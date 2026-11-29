@@ -674,5 +674,12 @@
   "text": "BVIV 56.4 (+4.3% 24h) — BTC implied vol ticking up",
   "href": "#/deep/Volmex",
   "key": "BVIV"
+ },
+ {
+  "d": "2026-11-29",
+  "kind": "vol",
+  "text": "BVIV 59.7 (+5.6% 24h) — BTC implied vol spiking",
+  "href": "#/deep/Volmex",
+  "key": "BVIV"
  }
 ]
