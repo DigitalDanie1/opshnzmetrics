@@ -730,5 +730,40 @@
   "text": "BVIV 79.0 (+47.5% 24h) — BTC implied vol spiking",
   "href": "#/deep/Volmex",
   "key": "BVIV"
+ },
+ {
+  "d": "2026-12-05",
+  "kind": "move",
+  "text": "$DIME −21.5% in 24h",
+  "href": "#/deep/Paradex",
+  "key": "$DIME"
+ },
+ {
+  "d": "2026-12-05",
+  "kind": "move",
+  "text": "$AEVO −15.0% in 24h",
+  "href": "#/deep/Aevo",
+  "key": "$AEVO"
+ },
+ {
+  "d": "2026-12-05",
+  "kind": "move",
+  "text": "$SYN −29.5% in 24h",
+  "href": "#/deep/Hypercall",
+  "key": "$SYN"
+ },
+ {
+  "d": "2026-12-05",
+  "kind": "move",
+  "text": "$GS −8.5% in 24h",
+  "href": "#/deep/GammaSwap",
+  "key": "$GS"
+ },
+ {
+  "d": "2026-12-05",
+  "kind": "vol",
+  "text": "BVIV 101.1 (+12.8% 24h) — BTC implied vol spiking",
+  "href": "#/deep/Volmex",
+  "key": "BVIV"
  }
 ]
