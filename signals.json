@@ -765,5 +765,19 @@
   "text": "BVIV 101.1 (+12.8% 24h) — BTC implied vol spiking",
   "href": "#/deep/Volmex",
   "key": "BVIV"
+ },
+ {
+  "d": "2026-12-06",
+  "kind": "move",
+  "text": "$DIME +12.6% in 24h",
+  "href": "#/deep/Paradex",
+  "key": "$DIME"
+ },
+ {
+  "d": "2026-12-06",
+  "kind": "vol",
+  "text": "BVIV 95.2 (−4.5% 24h) — BTC implied vol easing",
+  "href": "#/deep/Volmex",
+  "key": "BVIV"
  }
 ]
