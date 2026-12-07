@@ -779,5 +779,19 @@
   "text": "BVIV 95.2 (−4.5% 24h) — BTC implied vol easing",
   "href": "#/deep/Volmex",
   "key": "BVIV"
+ },
+ {
+  "d": "2026-12-07",
+  "kind": "move",
+  "text": "$AEVO +14.0% in 24h",
+  "href": "#/deep/Aevo",
+  "key": "$AEVO"
+ },
+ {
+  "d": "2026-12-07",
+  "kind": "vol",
+  "text": "BVIV 81.9 (−14.0% 24h) — BTC implied vol collapsing",
+  "href": "#/deep/Volmex",
+  "key": "BVIV"
  }
 ]
