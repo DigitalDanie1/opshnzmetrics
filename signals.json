@@ -881,8 +881,15 @@
  {
   "d": "2026-12-13",
   "kind": "vol",
-  "text": "BVIV 72.4 (−9.3% 24h) — BTC implied vol collapsing",
+  "text": "BVIV 70.8 (−0.9% 24h) — BTC implied vol easing",
   "href": "#/deep/Volmex",
   "key": "BVIV"
+ },
+ {
+  "d": "2026-12-13",
+  "kind": "move",
+  "text": "$DIME +8.8% in 24h",
+  "href": "#/deep/Paradex",
+  "key": "$DIME"
  }
 ]
