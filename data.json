@@ -312,23 +312,11 @@
           "If January hike odds move toward certainty, crypto stays under pressure. Soft data that pulls those odds down is the main relief path."
         ]
       ],
-      "options": "BTC fell from about $84k in early October to about $45k (low $40.8k in the week of Nov 30).\nOptions price 60% vol — the 90th percentile of the year — yet BTC is realizing 86%, so options are cheap versus actual moves.\nPuts cost about 14 vol points more than calls (19 a week ago), and dealers are short gamma below about $51.4k, which tends to amplify moves. Snapshot Dec 15.",
+      "options": "Context: BTC fell from about $84k in early October to a $40.8k low in the week of Nov 30.",
       "watch": [
-        [
-          "Dec 15 · 22:30 KST",
-          "US PPI (Nov) — forecast −0.2% m/m"
-        ],
-        [
-          "Dec 16 · 22:30 KST",
-          "US retail sales (Nov)"
-        ],
         [
           "Jan 28 · 04:00 KST",
           "FOMC decision (Jan 26–27 meeting)"
-        ],
-        [
-          "Daily",
-          "BTC vs the about $51.4k gamma flip and the $50k strike walls"
         ]
       ],
       "sources": [

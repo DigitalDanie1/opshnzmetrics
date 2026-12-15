@@ -1576,6 +1576,7 @@ body.tg .eco-search{display:none}
 .mn-r p i{font-style:normal;display:inline-block;min-width:70px;font-size:11px;font-weight:600;letter-spacing:.08em;text-transform:uppercase;margin-right:8px;color:var(--mute)}
 .mn-r p i.t-c{color:var(--amber)}.mn-r p i.t-a{color:#86b6ff}
 .mn-w time{display:inline-block;min-width:150px;font-size:12.5px;color:var(--amber)}
+.mn-r p.mn-live{font-size:12px;color:var(--mute);display:flex;align-items:center;gap:6px}.mn-r p.mn-live .sc-dot{margin:0}
 .mn-src{margin-top:14px;font-size:12.5px;color:var(--mute);display:flex;gap:12px;flex-wrap:wrap}
 .mn-src a{color:var(--ink2);border-bottom:1px solid var(--line2)}
 @media (max-width:800px){.mn-two{grid-template-columns:1fr}}
@@ -3488,11 +3489,47 @@ function renderMacroNow(){
     <div class="mn-f">${(M.facts || []).map(f => `<div class="${f.hot ? 'hot' : ''}"><span>${esc(f.k)} <em>${esc(f.d || '')}</em></span><b>${esc(f.a)}</b>${f.e || f.p ? `<small>${f.e ? 'Est. ' + esc(f.e) : ''}${f.e && f.p ? ' · ' : ''}${f.p ? 'Prev. ' + esc(f.p) : ''}</small>` : ''}</div>`).join('')}</div>
     <div class="mn-two">
       <div class="mn-r"><h4>WHAT IT MEANS</h4>${(M.read || []).map(([t, x]) => `<p><i class="t-${t.toLowerCase()}">${tag(t)}</i>${esc(x)}</p>`).join('')}</div>
-      <div class="mn-r"><h4>FOR OPTIONS</h4>${(M.options || '').split('\n').filter(Boolean).map(x => `<p>${esc(x)}</p>`).join('')}<h4>WATCH NEXT</h4>${(M.watch || []).map(([w, t]) => `<p class="mn-w"><time>${esc(w)}</time>${esc(t)}</p>`).join('')}</div>
+      <div class="mn-r"><h4>FOR OPTIONS</h4>${mnOptions()}${(M.options || '').split('\n').filter(Boolean).map(x => `<p>${esc(x)}</p>`).join('')}<h4>WATCH NEXT</h4>${mnWatch(M.watch || []).map(([w, t]) => `<p class="mn-w"><time>${esc(w)}</time>${esc(t)}</p>`).join('')}</div>
     </div>
     <div class="mn-src">Sources ${(M.sources || []).map(([l, u]) => `<a href="${esc(u)}" target="_blank" rel="noopener">${esc(l)} ↗</a>`).join('')}</div>
     </div>${tapeHTML(M.events || [])}</div>
   </div>`;
+}
+// 매크로 패널 숫자는 손으로 적지 않는다: 옵션 지표는 DM 실시간(없으면 오늘 빌드 스냅샷), 일정은 캘린더에서 자동
+let mnLive = null;
+function mnOptions(){
+  const a = stAsset, L = mnLive && mnLive.asset === a ? mnLive.ms : null, A = (SNAP.dm && SNAP.dm.assets[a]) || {};
+  const v = {
+    S: L ? L.spot && L.spot.value : A.spot, iv: L ? L.atm_iv_30d && L.atm_iv_30d.value : A.iv30, rv: L ? L.rv && L.rv.value : A.rv && A.rv.value,
+    pct: L ? L.iv_percentile && L.iv_percentile.percentile : A.ivPct && A.ivPct.percentile, flip: L ? L.gamma_flip && L.gamma_flip.strike : A.flip && A.flip.strike,
+    reg: L ? L.net_gamma && L.net_gamma.regime : A.gamma && A.gamma.regime, pw: L ? L.put_wall && L.put_wall.strike : A.putWall && A.putWall.strike, cw: L ? L.call_wall && L.call_wall.strike : A.callWall && A.callWall.strike,
+  };
+  if (!v.S || v.iv == null) return '';
+  const k = x => x >= 1e4 ? '$' + (x / 1e3).toFixed(1).replace(/\.0$/, '') + 'k' : '$' + Math.round(x).toLocaleString('en-US');
+  const ord = n => n + (n % 100 > 10 && n % 100 < 14 ? 'th' : ['th', 'st', 'nd', 'rd'][n % 10] || 'th');
+  const gap = v.rv != null ? v.iv - v.rv : null, R = (A.senti || {});
+  const at = L ? new Date(mnLive.at) : new Date(SNAP.at), when = at.toLocaleString('en-US', {timeZone:'Asia/Seoul', month:'short', day:'numeric', hour:'2-digit', minute:'2-digit', hour12:false});
+  const out = [
+    `${a} ${k(v.S)}. Options price ${v.iv.toFixed(0)}% vol${v.pct != null ? ` (${ord(Math.round(v.pct))} percentile of the year)` : ''}${gap != null ? `, while ${a} is realizing ${v.rv.toFixed(0)}% — options are ${gap < -2 ? '<b>cheap</b> versus actual moves' : gap > 2 ? '<b>rich</b> versus actual moves' : 'fairly priced versus actual moves'}` : ''}.`,
+    [v.reg ? `Dealers are ${v.reg === 'short_gamma' ? '<b>short gamma</b>' : 'long gamma'}${v.flip ? ` (flip ${k(v.flip)})` : ''}, which tends to ${v.reg === 'short_gamma' ? 'amplify' : 'dampen'} moves` : '', v.pw || v.cw ? `largest put strike ${v.pw ? k(v.pw) : '—'}, call strike ${v.cw ? k(v.cw) : '—'}` : ''].filter(Boolean).join('; ') + '.',
+    R.rr != null ? `Puts cost ${Math.abs(R.rr).toFixed(0)} vol points ${R.rr < 0 ? 'more' : 'less'} than calls${R.rr7 != null ? ` (${Math.abs(R.rr7).toFixed(0)} a week ago)` : ''}.` : '',
+  ].filter(Boolean);
+  return out.map(x => `<p>${x}</p>`).join('') + `<p class="mn-live"><span class="sc-dot${L ? '' : ' off'}"></span>${L ? 'Live' : 'Daily snapshot'} · ${when} KST</p>`;
+}
+function mnWatch(hand){
+  // 캘린더(이번 주) 다가올 발표 + 손으로 적은 먼 일정. 지난 일정은 자동으로 빠진다
+  const now = Date.now(), kst = t => new Date(t).toLocaleString('en-US', {timeZone:'Asia/Seoul', month:'short', day:'numeric', hour:'2-digit', minute:'2-digit', hour12:false}).replace(', ', ' · ') + ' KST';
+  const g = {};
+  for (const e of SNAP.macro || []) { const t = Date.parse(e.date); if (!t || t < now - 30 * 6e4) continue; (g[t] = g[t] || []).push(e); }
+  const auto = Object.keys(g).sort((x, y) => x - y).map(t => [kst(+t), g[t].map(e => `${e.title}${e.forecast ? ' · fcst ' + e.forecast : ''}${e.previous ? ' (prev ' + e.previous + ')' : ''}`).join(' / ')]);
+  const yr = new Date().getUTCFullYear(), seen = new Set(auto.map(r => r[0]));
+  const keep = hand.filter(([w]) => {
+    if (seen.has(w)) return false;
+    const m = /^([A-Z][a-z]{2}) (\d{1,2})(?: · (\d{2}):(\d{2}))?/.exec(w); if (!m) return true;
+    let t = Date.parse(`${m[1]} ${m[2]}, ${yr} ${m[3] || 23}:${m[4] || 59}:00 GMT+0900`); if (t < now - 180 * 864e5) t = Date.parse(`${m[1]} ${m[2]}, ${yr + 1} ${m[3] || 23}:${m[4] || 59}:00 GMT+0900`);
+    return !(t < now - 30 * 6e4);
+  });
+  return [...auto, ...keep];
 }
 // 매크로 패널 옆: BTC · 나스닥100 선물 1시간봉 + 발표 시점
 function tapeHTML(events){
@@ -3654,6 +3691,7 @@ async function scLive(){
   if (!scSrc) scSrc = await SC_J('https://www.derivativesmonkey.com/api/market/sources-all');
   const src = ((scSrc && scSrc.assets && scSrc.assets[a]) || {}).sources || [];
   const [ms, book, kl] = await Promise.all([src.length ? SC_J(`https://www.derivativesmonkey.com/api/market/market-summary?asset=${a}&sources=${src.join(',')}`) : null, cur ? SC_J(`https://www.deribit.com/api/v2/public/get_book_summary_by_currency?currency=${cur}&kind=option`) : null, SC_J(`https://data-api.binance.vision/api/v3/klines?symbol=${asset}USDT&interval=1h&limit=192`)]);
+  if (ms && ms.spot && asset === stAsset) { mnLive = {asset, ms, at: Date.now()}; if (!(Array.isArray(kl) && kl.length)) renderMacroNow(); }
   if (Array.isArray(kl) && kl.length && SNAP.tape && asset === stAsset) { SNAP.tape = {...SNAP.tape, [asset]: kl.map(r => [r[0], +r[1], +r[2], +r[3], +r[4]]), live: {...(SNAP.tape.live || {}), [asset]: Date.now()}}; renderMacroNow(); }
   scBusy = false; if (!$('scBar')) return; if (asset !== stAsset || scAgain) { scAgain = false; if (asset !== stAsset) return scLive(); }
   const A = (SNAP.dm && SNAP.dm.assets[asset]) || {}, now = Date.now(), live = !!(ms && ms.spot);
