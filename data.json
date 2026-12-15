@@ -237,94 +237,126 @@
       }
     ],
     "macroNow": {
-      "tag": "FED HOLD · GDP & PCE RELEASED",
-      "title": "Fed holds. Growth stays firm. Inflation persists.",
-      "asOf": "2026-10-30",
+      "tag": "FED HIKES · BTC NEAR $45K",
+      "title": "The Fed hiked again and signaled more — while BTC fell from $84k to about $45k",
+      "asOf": "2026-12-15",
       "facts": [
         {
-          "k": "Fed Funds Rate",
-          "a": "3.75–4.00%",
+          "k": "Fed funds rate (+25bp)",
+          "a": "4–4.25%",
           "e": "",
           "p": "3.75–4.00%",
-          "d": "Oct 28",
-          "hot": false
+          "d": "Dec 9",
+          "hot": true
         },
         {
-          "k": "Advance GDP q/q",
-          "a": "3.4%",
+          "k": "Jan hike odds",
+          "a": "70%",
           "e": "",
           "p": "",
-          "d": "Oct 29",
+          "d": "CME, approx.",
           "hot": false
         },
         {
-          "k": "Core PCE Price Index m/m",
-          "a": "0.3%",
-          "e": "",
+          "k": "CPI m/m",
+          "a": "-0.1%",
+          "e": "-0.1%",
+          "p": "0.4%",
+          "d": "Dec 10",
+          "hot": false
+        },
+        {
+          "k": "CPI y/y",
+          "a": "3.7%",
+          "e": "3.7%",
+          "p": "",
+          "d": "Dec 10",
+          "hot": false
+        },
+        {
+          "k": "Core CPI m/m",
+          "a": "0.2%",
+          "e": "0.2%",
           "p": "0.3%",
-          "d": "Oct 29",
+          "d": "Dec 10",
           "hot": false
         },
         {
-          "k": "Core PCE y/y",
-          "a": "3.1%",
-          "e": "",
+          "k": "Core CPI y/y",
+          "a": "2.9%",
+          "e": "2.9%",
           "p": "",
-          "d": "Oct 29",
+          "d": "Dec 10",
           "hot": false
         }
       ],
       "read": [
         [
           "F",
-          "Fed vote: 10–2 to hold. Two members preferred a hike."
+          "The Fed raised rates 25bp to 4.00–4.25% by a 12–0 vote, its second hike of 2026. The dots show at least two more hikes in 2027."
         ],
         [
           "F",
-          "Q3 GDP: +3.4% annualized."
-        ],
-        [
-          "F",
-          "Core PCE: +0.3% monthly. +3.1% yearly."
+          "November CPI matched forecasts: −0.1% on the month as gasoline fell 8.6%, 3.7% on the year. Core rose 0.2% (2.9% y/y)."
         ],
         [
           "I",
-          "Inflation remains above 2%. The next rate move is uncertain."
+          "Cheaper gas did not soften the Fed. Warsh: “Inflation is too high, and it’s our job to bring it down.” Futures price about 70% odds of another hike in January."
+        ],
+        [
+          "A",
+          "More tightening is already partly priced. A hot PPI or retail-sales print this week would add to it."
+        ],
+        [
+          "C",
+          "If January hike odds move toward certainty, crypto stays under pressure. Soft data that pulls those odds down is the main relief path."
         ]
       ],
-      "options": "Compare implied and realized volatility.\nThen choose your expiry.\nPost-Fed positioning remains unverified.",
+      "options": "BTC fell from about $84k in early October to about $45k (low $40.8k in the week of Nov 30).\nOptions price 60% vol — the 90th percentile of the year — yet BTC is realizing 86%, so options are cheap versus actual moves.\nPuts cost about 14 vol points more than calls (19 a week ago), and dealers are short gamma below about $51.4k, which tends to amplify moves. Snapshot Dec 15.",
       "watch": [
         [
-          "Dec 8–9",
-          "Next FOMC"
+          "Dec 15 · 22:30 KST",
+          "US PPI (Nov) — forecast −0.2% m/m"
         ],
         [
-          "Next data",
-          "Inflation & jobs"
+          "Dec 16 · 22:30 KST",
+          "US retail sales (Nov)"
         ],
         [
-          "Options",
-          "Implied vs. realized volatility"
+          "Jan 28 · 04:00 KST",
+          "FOMC decision (Jan 26–27 meeting)"
+        ],
+        [
+          "Daily",
+          "BTC vs the about $51.4k gamma flip and the $50k strike walls"
         ]
       ],
       "sources": [
         [
-          "Fed · Oct 28",
-          "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261028a.htm"
+          "Fed statement · Dec 9",
+          "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm"
         ],
         [
-          "BEA GDP · Oct 29",
-          "https://www.bea.gov/data/gdp/gross-domestic-product"
+          "BLS CPI · Dec 10",
+          "https://www.bls.gov/news.release/cpi.nr0.htm"
         ],
         [
-          "BEA PCE · Oct 29",
-          "https://www.bea.gov/news/2026/personal-income-and-outlays-september-2026"
+          "Reuters · Dec 9",
+          "https://www.reuters.com/business/fed-poised-unveil-rate-hike-updated-policymaker-projections-2026-12-09/"
+        ],
+        [
+          "CNBC CPI · Dec 10",
+          "https://www.cnbc.com/2026/12/10/cpi-inflation-report-november-2026.html"
         ]
       ],
       "events": [
         [
           "FOMC",
-          "2026-10-28T18:00:00Z"
+          "2026-12-09T19:00:00Z"
+        ],
+        [
+          "CPI",
+          "2026-12-10T13:30:00Z"
         ]
       ]
     }

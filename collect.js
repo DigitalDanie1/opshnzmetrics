@@ -519,16 +519,16 @@ async function majorsHistory() {
 async function macroTape() {
   const out = {};
   for (const t of ['BTC', 'ETH', 'SOL', 'HYPE', 'ZEC']) {
-    const bk = await getJSON(`https://data-api.binance.vision/api/v3/klines?symbol=${t}USDT&interval=1h&limit=96`, 3);
+    const bk = await getJSON(`https://data-api.binance.vision/api/v3/klines?symbol=${t}USDT&interval=1h&limit=192`, 3);
     if (Array.isArray(bk)) out[t] = bk.map(r => [r[0], ...r.slice(1, 5).map(v => +(+v).toPrecision(6))]);
   }
   try {
-    const r = await fetch('https://query1.finance.yahoo.com/v8/finance/chart/NQ=F?interval=60m&range=5d', { headers: { 'user-agent': 'Mozilla/5.0' } });
+    const r = await fetch('https://query1.finance.yahoo.com/v8/finance/chart/NQ=F?interval=60m&range=1mo', { headers: { 'user-agent': 'Mozilla/5.0' } });
     const j = r.ok ? await r.json() : null, c = j && j.chart && j.chart.result && j.chart.result[0];
     if (c) {
       const q = c.indicators.quote[0], rows = [];
       c.timestamp.forEach((t, i) => { if ([q.open[i], q.high[i], q.low[i], q.close[i]].every(v => v != null)) rows.push([t * 1000, +q.open[i].toFixed(2), +q.high[i].toFixed(2), +q.low[i].toFixed(2), +q.close[i].toFixed(2)]); });
-      out.NQ = rows.filter(r => r[0] % 36e5 === 0).slice(-96);
+      out.NQ = rows.filter(r => r[0] % 36e5 === 0).slice(-192);
     }
   } catch {}
   return Object.keys(out).length ? { at: Date.now(), ...out } : null;

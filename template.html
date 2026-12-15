@@ -3475,6 +3475,8 @@ const kRound = v => v >= 1000 ? '$' + (v / 1000).toFixed(v >= 1e4 ? 0 : 1) + 'k'
 function renderMacroNow(){
   const M = (BOOT.config.strategy || {}).macroNow, box = $('macroNow'); if (!box) return;
   if (!M) { box.hidden = true; return; }
+  // 손으로 넣는 패널: 3주 넘게 갱신이 없으면 오래된 이야기를 최신처럼 보여주지 않는다
+  if (!M.asOf || Date.now() - Date.parse(M.asOf + 'T12:00:00Z') > 21 * 864e5) { box.hidden = true; return; }
   box.hidden = false;
   const collectedAt = Date.parse(SNAP.at), stale = !Number.isFinite(collectedAt) || Date.now() - collectedAt > 36 * 3600e3;
   const freshness = `<p role="status" style="color:${stale ? '#ff9b72' : 'var(--mute)'};margin-bottom:12px">${stale ? 'STALE MARKET DATA · ' : 'Market data collected · '}${Number.isFinite(collectedAt) ? new Date(collectedAt).toLocaleString('en-GB', {timeZone:'Asia/Seoul'}) + ' KST' : 'timestamp unavailable'} · Macro checked separately.</p>`;
@@ -3651,7 +3653,7 @@ async function scLive(){
   scBusy = true; const asset = stAsset, a = asset.toLowerCase(), cur = ['BTC', 'ETH'].includes(asset) ? asset : null;
   if (!scSrc) scSrc = await SC_J('https://www.derivativesmonkey.com/api/market/sources-all');
   const src = ((scSrc && scSrc.assets && scSrc.assets[a]) || {}).sources || [];
-  const [ms, book, kl] = await Promise.all([src.length ? SC_J(`https://www.derivativesmonkey.com/api/market/market-summary?asset=${a}&sources=${src.join(',')}`) : null, cur ? SC_J(`https://www.deribit.com/api/v2/public/get_book_summary_by_currency?currency=${cur}&kind=option`) : null, SC_J(`https://data-api.binance.vision/api/v3/klines?symbol=${asset}USDT&interval=1h&limit=96`)]);
+  const [ms, book, kl] = await Promise.all([src.length ? SC_J(`https://www.derivativesmonkey.com/api/market/market-summary?asset=${a}&sources=${src.join(',')}`) : null, cur ? SC_J(`https://www.deribit.com/api/v2/public/get_book_summary_by_currency?currency=${cur}&kind=option`) : null, SC_J(`https://data-api.binance.vision/api/v3/klines?symbol=${asset}USDT&interval=1h&limit=192`)]);
   if (Array.isArray(kl) && kl.length && SNAP.tape && asset === stAsset) { SNAP.tape = {...SNAP.tape, [asset]: kl.map(r => [r[0], +r[1], +r[2], +r[3], +r[4]]), live: {...(SNAP.tape.live || {}), [asset]: Date.now()}}; renderMacroNow(); }
   scBusy = false; if (!$('scBar')) return; if (asset !== stAsset || scAgain) { scAgain = false; if (asset !== stAsset) return scLive(); }
   const A = (SNAP.dm && SNAP.dm.assets[asset]) || {}, now = Date.now(), live = !!(ms && ms.spot);
