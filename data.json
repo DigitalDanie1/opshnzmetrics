@@ -2687,6 +2687,25 @@
       "keywords": [],
       "note": "Launched Print Strangle orders and listed QQQ with up to 20x leverage.",
       "auto": true
+    },
+    {
+      "ticker": "",
+      "name": "yutori",
+      "stage": "post",
+      "core": false,
+      "lineage": "",
+      "origin": "",
+      "home": "Hyperliquid",
+      "what": "yutori offers synthetic options built from Hyperliquid perps, with the YTR token on Elysium",
+      "cg": "yutori",
+      "llama": [
+        "parent#yutori"
+      ],
+      "site": "",
+      "x": "yutori_trade",
+      "keywords": [],
+      "note": "",
+      "auto": true
     }
   ],
   "benchmark": {

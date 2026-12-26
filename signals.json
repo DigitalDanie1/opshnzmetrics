@@ -1017,5 +1017,18 @@
   "text": "BVIV 68.0 (+0.2% 24h) — BTC implied vol ticking up",
   "href": "#/deep/Volmex",
   "key": "BVIV"
+ },
+ {
+  "d": "2026-12-26",
+  "kind": "new",
+  "text": "New options project spotted: yutori",
+  "href": "#/deep/yutori"
+ },
+ {
+  "d": "2026-12-26",
+  "kind": "vol",
+  "text": "BVIV 66.6 (−1.2% 24h) — BTC implied vol easing",
+  "href": "#/deep/Volmex",
+  "key": "BVIV"
  }
 ]
