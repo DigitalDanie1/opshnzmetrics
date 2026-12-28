@@ -1,5 +1,5 @@
 {
-  "headline": "This week · Nov 23–29: Derive launches RWA options, Paradex lists Anthropic options, Panoptic ships covered calls, Hegic halts after an exploit.",
+  "headline": "This week · Dec 21–27: Derive and Paradex add equity options, Bebop launches on Base, Pacifica expands to Arbitrum.",
   "relations": [
     {
       "a": "Odette",
@@ -370,7 +370,7 @@
         "Ex-Lyra",
         "#1 onchain options"
       ],
-      "note": "Launched RWA options on Nvidia, Anthropic, WTI, S&P 500, Nasdaq-100 and gold. Traded $4.67B in November through Nov 28.",
+      "note": "Listed TSLA, GOOGL and SNDK options. Buyback #98 purchased 211,830 DRV.",
       "app": "https://www.derive.xyz/options/eth",
       "backers": {
         "total": null,
@@ -479,7 +479,7 @@
         "Paradigm-incubated",
         "Perps"
       ],
-      "note": "Listed Anthropic (ANT) options with up to $300K instant liquidity. Launched Onboarding V2 with passkey sign-in.",
+      "note": "Added GOOGL, MRVL, CRWD and COIN options. Reported $374M options OI on Dec 24.",
       "deep": {
         "thesis": "",
         "catalysts": [],
@@ -619,7 +619,7 @@
         "Pre-launch perps",
         "Own rollup"
       ],
-      "note": "Opened a market-making program for BTC and ETH perps and options, with 250,000 AEVO reserved each week.",
+      "note": "Year-end 808,800 USDC reward campaign closes Dec 28 at 08:00 UTC.",
       "app": "https://app.aevo.xyz/option/eth",
       "backers": {
         "total": null,
@@ -763,7 +763,7 @@
         "AMM liquidity",
         "OG"
       ],
-      "note": "Finished V2 matching-engine and contract changes from its testnet competition and open-sourced its market-making bot.",
+      "note": "",
       "deep": {
         "thesis": "",
         "catalysts": [],
@@ -894,7 +894,7 @@
         "Points",
         "HYPE options"
       ],
-      "note": "Passed $200M in notional volume. Launched Dream Analytics with live trade data and shareable trade links.",
+      "note": "",
       "deep": {
         "thesis": "",
         "catalysts": [
@@ -967,7 +967,7 @@
         "24/7",
         "Non-custodial"
       ],
-      "note": "Received a Base Builder Grant and reported $500M+ in notional volume. Launched Optionz Korea with Block Scholes.",
+      "note": "Reported over $590M traded and 30 eligible wallets for its S1 airdrop.",
       "app": "https://callput.app",
       "backers": {
         "level": "none",
@@ -1007,7 +1007,7 @@
         "Non-custodial",
         "Self-custody"
       ],
-      "note": "",
+      "note": "Shared closed alpha invitation access.",
       "app": "https://joyride.exchange",
       "isNew": true,
       "backers": {
@@ -1124,7 +1124,7 @@
         "Unsecured credit",
         "Option vaults"
       ],
-      "note": "Signed a $5M senior warehouse facility with GigFi and added DefiLlama proof of reserves for USD3.",
+      "note": "Expanded to Base via Chainlink CCIP. Reports $100M+ deployed across six fintech lenders.",
       "app": "https://app.3jane.xyz",
       "backers": {
         "total": null,
@@ -1329,7 +1329,7 @@
         "Fixed yield",
         "RFQ"
       ],
-      "note": "",
+      "note": "Introduced Explore Strategies for finding and executing strategies.",
       "status": "Points · v12",
       "points": "Activity points + referral points (period v12) — open one position to unlock your referral code",
       "pointsUrl": "https://app.rysk.finance/points/",
@@ -1414,7 +1414,7 @@
         "Uniswap LP",
         "Oracle-free"
       ],
-      "note": "Launched Perpetual Covered Calls (PCCs), streaming options premium on held tokens and tokenized equities.",
+      "note": "Finished unwinding affected pools; withdrawals reopened in the UI.",
       "backers": {
         "total": null,
         "totalNote": "",
@@ -1479,7 +1479,7 @@
         "ETH & BTC options",
         "One-click strategies"
       ],
-      "note": "Halted options trading after an exploit of off-chain oracle prices; said affected users will be fully compensated.",
+      "note": "",
       "backers": {
         "level": "none",
         "summary": null,
@@ -1614,7 +1614,7 @@
         "DAO",
         "Onchain settlement"
       ],
-      "note": "Paused new orders on some products after a market-maker quoting interruption; said quoting resumes next week.",
+      "note": "Reported burning 3,898 RCH from fees and the automator airdrop share.",
       "backers": {
         "level": "none",
         "summary": null,
@@ -1660,7 +1660,7 @@
         "Leveraged vaults",
         "Ex-dHEDGE"
       ],
-      "note": "Added a Derive trader badge on Base that pays 5% USDC cashback on option buys made through Toros.",
+      "note": "",
       "backers": {
         "level": "none",
         "summary": null,
@@ -1714,7 +1714,7 @@
         "CLAMM",
         "Ex-Dopex"
       ],
-      "note": "",
+      "note": "Added options on ANT, TSLA and three other tech stocks.",
       "backers": {
         "level": "none",
         "summary": null,
@@ -1778,7 +1778,7 @@
       "keywords": [
         "Real yield"
       ],
-      "note": "Listed SPCXx (tokenized SpaceX) buy and sell vaults expiring Dec 2.",
+      "note": "Bitcoin vaults went live on Base, Ethereum and Hyperliquid.",
       "isNew": false,
       "backers": {
         "level": "none",
@@ -2029,7 +2029,7 @@
       "status": "Public beta",
       "since": "2026-08",
       "isNew": true,
-      "note": "Listed HYPE options with daily, monthly and quarterly expiries.",
+      "note": "",
       "deep": {
         "thesis": "Barrier-style payoffs for retail: a one-touch option settles the moment price taps the strike, so a flash wick pays out instead of liquidating you — the opposite of perps.",
         "catalysts": [
@@ -2163,7 +2163,7 @@
         "Covered calls",
         "Stock lending"
       ],
-      "note": "Launched Earn Upfront in beta for NVDA covered calls and cash-secured puts, now quoting 24/7.",
+      "note": "Announced a 1,000 USDG holiday drop with deposit and holding conditions.",
       "auto": true,
       "backers": {
         "level": "none",
@@ -2198,7 +2198,7 @@
         "Copy bets",
         "No options jargon"
       ],
-      "note": "Added trading of Derive RWA options through Derive's order book and RFQ.",
+      "note": "",
       "deep": {
         "thesis": "",
         "catalysts": [
@@ -2493,7 +2493,7 @@
         "Liquidity vaults",
         "HyperEVM"
       ],
-      "note": "",
+      "note": "Announced BTC/USD tie updates, Dice Bonus and BNB Chain support. New rounds paused during the upgrade.",
       "auto": true,
       "app": "https://beta.ace.pro/"
     },
@@ -2539,7 +2539,7 @@
         "Derive V3",
         "Testnet"
       ],
-      "note": "Announced testnet competition Season 2 from Nov 30, with RWA markets via Derive and 30,000 DRV in prizes.",
+      "note": "",
       "deep": {
         "thesis": "Earn while BTC meets your chosen price conditions. No expiry. Testnet only.",
         "catalysts": [
@@ -2582,7 +2582,7 @@
         "RFQ",
         "bopAMM"
       ],
-      "note": "Opened early access to Bebop Options for Ambire and Zerion wallet users.",
+      "note": "Launched Bebop Options on Base with upfront premiums on WETH and cbBTC.",
       "deep": {
         "thesis": "Execution infrastructure for traders, apps and routers. RFQ connects market makers to takers.",
         "catalysts": [],
@@ -2685,7 +2685,7 @@
       "site": "https://app.pacifica.fi",
       "x": "pacifica_fi",
       "keywords": [],
-      "note": "Launched Print Strangle orders and listed QQQ with up to 20x leverage.",
+      "note": "Launched native Arbitrum access, Print Scale Orders and Neptune Dashboards.",
       "auto": true
     },
     {
@@ -2704,7 +2704,7 @@
       "site": "",
       "x": "yutori_trade",
       "keywords": [],
-      "note": "",
+      "note": "Added a portfolio P&L chart and deposit shortcut. Listed on DefiLlama.",
       "auto": true
     }
   ],
@@ -2745,156 +2745,128 @@
     ]
   },
   "traderViews": {
-    "checkedAt": "2026-11-30T02:12:11Z",
+    "checkedAt": "2026-12-28T02:11:24Z",
     "windowDays": 7,
     "sources": [
       {
         "name": "QCP Capital",
         "url": "https://www.qcpgroup.com/topic/market-updates/",
-        "status": "Nov 23 Market Colour on defensive put skew and elevated vol verified and included. Nov 25 Macro Themes and Nov 27 Market Colour are macro only."
+        "status": "Dec 21 Market Colour verified through official X embeds; elevated IV and thin holiday liquidity."
       },
       {
         "name": "Greeks.live",
         "url": "https://www.greeks.live/",
-        "status": "Nov 27 monthly expiry and weekly report on official X verified and included."
+        "status": "No in-window desk view verified. Latest relevant public X posts predate the window."
       },
       {
         "name": "Deribit Insights",
         "url": "https://insights.deribit.com/industry/",
-        "status": "Nothing usable this week. Official X posts were podcast clips, and the Insights feed has no new posts."
+        "status": "Dec 25 expiry data and Dec 21 calendar verified on official Deribit X; expiry data included."
       },
       {
         "name": "Block Scholes",
-        "url": "https://www.blockscholes.com/resource-centre",
-        "status": "Nov 23 BSIV, Nov 25 risk appetite, Nov 26 Fed-week premium and Nov 27 weekly options volume posts verified on official X and included."
+        "url": "https://www.blockscholes.com/research",
+        "status": "Dec 23 BSIV and SUI historical volatility comparison verified on official X."
       },
       {
         "name": "Glassnode",
-        "url": "https://research.glassnode.com/",
-        "status": "Nov 25 posts on short gamma and the heaviest put buying since June 2022 verified and included. Other posts were on-chain or ETF context."
+        "url": "https://research.glassnode.com/the-week-onchain-week-51-2026/",
+        "status": "Dec 22 Holiday Range research verified, including its options section."
       },
       {
         "name": "Amberdata",
         "url": "https://blog.amberdata.io/tag/featured",
-        "status": "Nothing usable this week. The blog still redirects to the Kaiko acquisition page, and the AmberdataAPI X profile returned 404."
+        "status": "Public X profile unavailable; no dated derivatives view verified."
       },
       {
         "name": "Volmex",
         "url": "https://blog.volmex.finance/",
-        "status": "Nothing usable this week. fxtwitter returned third-party posts instead of the official timeline, and the blog RSS has nothing new since 2025."
+        "status": "Public X showed a video without a substantive textual view; no dated options view verified."
       }
     ],
     "items": [
       {
-        "id": "blockscholes-2026-11-27",
-        "publisher": "Block Scholes",
-        "author": "Block Scholes",
-        "date": "2026-11-27",
+        "id": "qcp-2026-12-21",
+        "publisher": "QCP Capital",
+        "author": "QCP Capital",
+        "date": "2026-12-21",
         "assets": [
           "BTC",
-          "ETH",
-          "SOL",
-          "HYPE"
+          "Crypto"
         ],
-        "horizon": "Week to 26 Nov",
-        "stance": "Put-leaning flow",
-        "title": "Puts gain volume share in all four majors",
-        "view": "Block Scholes counted $46.1B of options traded on Deribit, Bybit and OKX from 20 to 26 Nov. BTC turnover fell 12% to $36.1B while puts rose to 55% of volume. SOL puts took the majority for the first time in three weeks, and HYPE turnover halved to $219M.",
-        "url": "https://x.com/BlockScholes/status/2126310404674531792",
-        "type": "Flow data"
+        "horizon": "Christmas week",
+        "stance": "Elevated volatility",
+        "title": "Thin holiday liquidity raises gap risk",
+        "view": "QCP described rangebound crypto trading but elevated implied volatility. With holiday liquidity thinning, it warned that modest flows could produce larger moves.",
+        "url": "https://x.com/QCPgroup/status/2134952248648352011",
+        "type": "Desk commentary",
+        "relatedUrls": [
+          "https://x.com/QCPgroup/status/2134952251978551393"
+        ]
       },
       {
-        "id": "greeks-2026-11-27",
-        "publisher": "Greeks.live",
-        "author": "Greeks.live",
-        "date": "2026-11-27",
+        "id": "deribit-2026-12-25",
+        "publisher": "Deribit Insights",
+        "author": "Deribit",
+        "date": "2026-12-25",
         "assets": [
           "BTC",
           "ETH"
         ],
-        "horizon": "Nov 27 expiry to Dec FOMC",
-        "stance": "Defensive",
-        "title": "Monthly expiry shows heavy BTC hedging and deep negative skew",
-        "view": "Greeks.live said the BTC expiry put/call ratio rose from 0.58 to 0.79 as traders packed near-term hedges into late November, with $56K–$58K puts added. It saw OTM puts priced more than 9 vol points over calls and a mildly inverted term structure. It suggested rolling ITM puts into mid-December and keeping December OTM puts into the FOMC.",
-        "url": "https://x.com/GreeksLive/status/2126185197205082259",
-        "type": "Desk commentary"
+        "horizon": "Dec 25 expiry",
+        "stance": "Call-heavy expiry",
+        "title": "Year-end expiry is call-heavy",
+        "view": "Deribit flagged about $10.83B of options due to expire on Dec 25. It reported calls at 63% of expiring notional, with BTC and ETH max pain at $60K and $1.75K.",
+        "url": "https://x.com/DeribitOfficial/status/2136173223578681574",
+        "type": "Expiry data"
       },
       {
-        "id": "blockscholes-2026-11-26",
+        "id": "blockscholes-2026-12-23",
         "publisher": "Block Scholes",
         "author": "Block Scholes",
-        "date": "2026-11-26",
-        "assets": [
-          "BTC"
-        ],
-        "horizon": "Dec 9 FOMC",
-        "stance": "Event premium",
-        "title": "BTC options pay up for Fed week despite a priced hike",
-        "view": "With a December Fed hike about 97% priced, Block Scholes said the 9 Dec BTC expiry carries a 10.8 vol-point Fed-week premium, against a median of -1.1 since 2024. Its backtest found straddles bought before 2026's pricier Fed weeks lost 59% and 85%.",
-        "url": "https://x.com/BlockScholes/status/2125994790755926490",
-        "type": "Research note"
-      },
-      {
-        "id": "glassnode-2026-11-25",
-        "publisher": "Glassnode",
-        "author": "Glassnode",
-        "date": "2026-11-25",
-        "assets": [
-          "BTC"
-        ],
-        "horizon": "Near term",
-        "stance": "Short gamma",
-        "title": "Dealers flip short gamma between $58K and $64K",
-        "view": "Glassnode said BTC is trading in a short gamma zone: dealers who cushioned price in October now sell as it falls and buy as it rises between $58K and $64K, which can speed up moves. It also said the latest rush into puts is the strongest since June 2022.",
-        "url": "https://x.com/glassnode/status/2125520978575048823",
-        "type": "Research note"
-      },
-      {
-        "id": "blockscholes-2026-11-25",
-        "publisher": "Block Scholes",
-        "author": "Block Scholes",
-        "date": "2026-11-25",
-        "assets": [
-          "BTC"
-        ],
-        "horizon": "7-day",
-        "stance": "Capitulation watch",
-        "title": "Short-dated vol peaks as risk appetite nears past lows",
-        "view": "Block Scholes said BTC 7-day ATM vol peaked at 92%, the highest since February, while its BTC Risk Appetite Index fell to -0.98, close to levels that marked past sentiment bottoms.",
-        "url": "https://x.com/BlockScholes/status/2125624226975526922",
-        "type": "Research note"
-      },
-      {
-        "id": "blockscholes-2026-11-23",
-        "publisher": "Block Scholes",
-        "author": "Block Scholes",
-        "date": "2026-11-23",
+        "date": "2026-12-23",
         "assets": [
           "BTC",
           "ETH",
           "SOL"
         ],
-        "horizon": "30-day",
-        "stance": "Elevated vol",
-        "title": "30-day vol jumps after BTC hits a two-year low",
-        "view": "Block Scholes put 30-day BSIV at 54.2% for BTC, 71.4% for ETH and 83.1% for SOL, up about 8–10 points in a week. BTC 30-day vol touched about 64% over the weekend as BTC fell near $55K before easing.",
-        "url": "https://x.com/BlockScholes/status/2124818355508990228",
+        "horizon": "30-day implied volatility",
+        "stance": "Mixed volatility",
+        "title": "SOL volatility rises as BTC eases on the week",
+        "view": "Block Scholes put 30-day implied volatility at 77.3% for BTC, 83.5% for ETH and 92.8% for SOL. Over seven days BTC fell 1.9 vol points while SOL rose 6.1.",
+        "url": "https://x.com/BlockScholes/status/2135683833093607426",
         "type": "Volatility index"
       },
       {
-        "id": "qcp-2026-11-23",
-        "publisher": "QCP Capital",
-        "author": "QCP Capital",
-        "date": "2026-11-23",
+        "id": "blockscholes-sui-2026-12-23",
+        "publisher": "Block Scholes",
+        "author": "Block Scholes",
+        "date": "2026-12-23",
+        "assets": [
+          "SUI",
+          "BTC"
+        ],
+        "horizon": "30-day forward realized volatility",
+        "stance": "Mixed volatility",
+        "title": "SUI implied volatility was an uneven guide",
+        "view": "In its historical comparison, Block Scholes found SUI 30-day implied volatility exceeded subsequent realized volatility on 46.4% of days. Its average errors were larger than BTC’s.",
+        "url": "https://x.com/BlockScholes/status/2135398919534481826",
+        "type": "Research note"
+      },
+      {
+        "id": "glassnode-2026-12-22",
+        "publisher": "Glassnode",
+        "author": "Glassnode",
+        "date": "2026-12-22",
         "assets": [
           "BTC"
         ],
-        "horizon": "Near term",
-        "stance": "Defensive",
-        "title": "Put skew still defensive after the weekend drop to $55K",
-        "view": "QCP said a real BTC recovery needs tech stocks to stabilise, ETF flows to turn positive and implied vol to fall back below 40. It read current vol levels and still-elevated put skew as a market wary of another leg lower.",
-        "url": "https://www.qcpgroup.com/insights/qcp-market-colour-62/",
-        "type": "Desk commentary"
+        "horizon": "Holiday week",
+        "stance": "Rangebound",
+        "title": "Holiday range with calmer options pricing",
+        "view": "Glassnode expected holiday trading to stay mostly within the $41K–$51K range. It reported one-week implied volatility back near 60%, close to recent realized volatility.",
+        "url": "https://research.glassnode.com/the-week-onchain-week-51-2026/",
+        "type": "Research note"
       }
     ],
     "archive": [
@@ -3246,6 +3218,117 @@
         "view": "Glassnode reports higher put-versus-call skew and rising options open interest, interpreting the move as increased demand for downside hedges. Its volatility-spread measure also moved closer to zero.",
         "url": "https://research.glassnode.com/btc-market-pulse-week-42-2026/",
         "type": "Research view"
+      },
+      {
+        "id": "blockscholes-2026-11-27",
+        "publisher": "Block Scholes",
+        "author": "Block Scholes",
+        "date": "2026-11-27",
+        "assets": [
+          "BTC",
+          "ETH",
+          "SOL",
+          "HYPE"
+        ],
+        "horizon": "Week to 26 Nov",
+        "stance": "Put-leaning flow",
+        "title": "Puts gain volume share in all four majors",
+        "view": "Block Scholes counted $46.1B of options traded on Deribit, Bybit and OKX from 20 to 26 Nov. BTC turnover fell 12% to $36.1B while puts rose to 55% of volume. SOL puts took the majority for the first time in three weeks, and HYPE turnover halved to $219M.",
+        "url": "https://x.com/BlockScholes/status/2126310404674531792",
+        "type": "Flow data"
+      },
+      {
+        "id": "greeks-2026-11-27",
+        "publisher": "Greeks.live",
+        "author": "Greeks.live",
+        "date": "2026-11-27",
+        "assets": [
+          "BTC",
+          "ETH"
+        ],
+        "horizon": "Nov 27 expiry to Dec FOMC",
+        "stance": "Defensive",
+        "title": "Monthly expiry shows heavy BTC hedging and deep negative skew",
+        "view": "Greeks.live said the BTC expiry put/call ratio rose from 0.58 to 0.79 as traders packed near-term hedges into late November, with $56K–$58K puts added. It saw OTM puts priced more than 9 vol points over calls and a mildly inverted term structure. It suggested rolling ITM puts into mid-December and keeping December OTM puts into the FOMC.",
+        "url": "https://x.com/GreeksLive/status/2126185197205082259",
+        "type": "Desk commentary"
+      },
+      {
+        "id": "blockscholes-2026-11-26",
+        "publisher": "Block Scholes",
+        "author": "Block Scholes",
+        "date": "2026-11-26",
+        "assets": [
+          "BTC"
+        ],
+        "horizon": "Dec 9 FOMC",
+        "stance": "Event premium",
+        "title": "BTC options pay up for Fed week despite a priced hike",
+        "view": "With a December Fed hike about 97% priced, Block Scholes said the 9 Dec BTC expiry carries a 10.8 vol-point Fed-week premium, against a median of -1.1 since 2024. Its backtest found straddles bought before 2026's pricier Fed weeks lost 59% and 85%.",
+        "url": "https://x.com/BlockScholes/status/2125994790755926490",
+        "type": "Research note"
+      },
+      {
+        "id": "glassnode-2026-11-25",
+        "publisher": "Glassnode",
+        "author": "Glassnode",
+        "date": "2026-11-25",
+        "assets": [
+          "BTC"
+        ],
+        "horizon": "Near term",
+        "stance": "Short gamma",
+        "title": "Dealers flip short gamma between $58K and $64K",
+        "view": "Glassnode said BTC is trading in a short gamma zone: dealers who cushioned price in October now sell as it falls and buy as it rises between $58K and $64K, which can speed up moves. It also said the latest rush into puts is the strongest since June 2022.",
+        "url": "https://x.com/glassnode/status/2125520978575048823",
+        "type": "Research note"
+      },
+      {
+        "id": "blockscholes-2026-11-25",
+        "publisher": "Block Scholes",
+        "author": "Block Scholes",
+        "date": "2026-11-25",
+        "assets": [
+          "BTC"
+        ],
+        "horizon": "7-day",
+        "stance": "Capitulation watch",
+        "title": "Short-dated vol peaks as risk appetite nears past lows",
+        "view": "Block Scholes said BTC 7-day ATM vol peaked at 92%, the highest since February, while its BTC Risk Appetite Index fell to -0.98, close to levels that marked past sentiment bottoms.",
+        "url": "https://x.com/BlockScholes/status/2125624226975526922",
+        "type": "Research note"
+      },
+      {
+        "id": "blockscholes-2026-11-23",
+        "publisher": "Block Scholes",
+        "author": "Block Scholes",
+        "date": "2026-11-23",
+        "assets": [
+          "BTC",
+          "ETH",
+          "SOL"
+        ],
+        "horizon": "30-day",
+        "stance": "Elevated vol",
+        "title": "30-day vol jumps after BTC hits a two-year low",
+        "view": "Block Scholes put 30-day BSIV at 54.2% for BTC, 71.4% for ETH and 83.1% for SOL, up about 8–10 points in a week. BTC 30-day vol touched about 64% over the weekend as BTC fell near $55K before easing.",
+        "url": "https://x.com/BlockScholes/status/2124818355508990228",
+        "type": "Volatility index"
+      },
+      {
+        "id": "qcp-2026-11-23",
+        "publisher": "QCP Capital",
+        "author": "QCP Capital",
+        "date": "2026-11-23",
+        "assets": [
+          "BTC"
+        ],
+        "horizon": "Near term",
+        "stance": "Defensive",
+        "title": "Put skew still defensive after the weekend drop to $55K",
+        "view": "QCP said a real BTC recovery needs tech stocks to stabilise, ETF flows to turn positive and implied vol to fall back below 40. It read current vol levels and still-elevated put skew as a market wary of another leg lower.",
+        "url": "https://www.qcpgroup.com/insights/qcp-market-colour-62/",
+        "type": "Desk commentary"
       }
     ]
   },

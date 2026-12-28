@@ -1,0 +1,1410 @@
+{
+  "week": "2026-W52",
+  "checkedAt": "2026-12-28T02:11:24Z",
+  "coverage": {
+    "timezone": "Asia/Seoul",
+    "startInclusive": "2026-12-21T00:00:00+09:00",
+    "endExclusive": "2026-12-28T00:00:00+09:00",
+    "projectCount": 43,
+    "limitations": "Public project sites and public X timelines checked. Selected posts verified with official X embeds. Undated pages, greetings and routine promotions excluded. Empty notes mean no qualifying update verified, not inactivity. Public timelines may be incomplete; SOFA site returned 403. Hypercall and Hunch have no X handle on file."
+  },
+  "previousHeadline": "This week · Nov 23–29: Derive launches RWA options, Paradex lists Anthropic options, Panoptic ships covered calls, Hegic halts after an exploit.",
+  "projects": [
+    {
+      "name": "Derive",
+      "sourcesChecked": [
+        {
+          "url": "https://www.derive.xyz",
+          "resolved": "https://www.derive.xyz/",
+          "status": 200
+        },
+        {
+          "url": "https://x.com/derivexyz",
+          "resolved": "https://x.com/derivexyz",
+          "status": 200
+        },
+        {
+          "url": "https://nitter.cf/derivexyz",
+          "status": 200,
+          "kind": "Public X timeline discovery"
+        }
+      ],
+      "datedSources": [
+        {
+          "url": "https://x.com/derivexyz/status/2135123496967762081",
+          "publishedAt": "2026-12-22T06:21:25.010000+09:00",
+          "dateBasis": "X snowflake timestamp, Asia/Seoul; author and text verified via official X public embed",
+          "kind": "Official project post"
+        },
+        {
+          "url": "https://x.com/derivexyz/status/2135504997102354929",
+          "publishedAt": "2026-12-23T07:37:21.730000+09:00",
+          "dateBasis": "X snowflake timestamp, Asia/Seoul; author and text verified via official X public embed",
+          "kind": "Official project post"
+        }
+      ],
+      "previousNote": "Launched RWA options on Nvidia, Anthropic, WTI, S&P 500, Nasdaq-100 and gold. Traded $4.67B in November through Nov 28.",
+      "note": "Listed TSLA, GOOGL and SNDK options. Buyback #98 purchased 211,830 DRV.",
+      "changed": true,
+      "status": "Verified in-window official update",
+      "coverageGaps": []
+    },
+    {
+      "name": "Paradex",
+      "sourcesChecked": [
+        {
+          "url": "https://www.paradex.trade",
+          "resolved": "https://www.paradex.trade/",
+          "status": 200
+        },
+        {
+          "url": "https://x.com/paradex",
+          "resolved": "https://x.com/paradex",
+          "status": 200
+        },
+        {
+          "url": "https://nitter.cf/paradex",
+          "status": 200,
+          "kind": "Public X timeline discovery"
+        },
+        {
+          "url": "https://nitter.cf/paradex?cursor=originals%3ADAAHCgABHajRcWq%5F%5F%2DkLAAIAAAATMjEzNTc5Mjg5NjUxOTU4MTk2MQgAAwAAAAIAAA",
+          "status": 200,
+          "kind": "Public X timeline discovery"
+        }
+      ],
+      "datedSources": [
+        {
+          "url": "https://x.com/paradex/status/2135038836740940042",
+          "publishedAt": "2026-12-22T00:45:00.439000+09:00",
+          "dateBasis": "X snowflake timestamp, Asia/Seoul; author and text verified via official X public embed",
+          "kind": "Official project post"
+        },
+        {
+          "url": "https://x.com/paradex/status/2135401223650251245",
+          "publishedAt": "2026-12-23T00:45:00.211000+09:00",
+          "dateBasis": "X snowflake timestamp, Asia/Seoul; author and text verified via official X public embed",
+          "kind": "Official project post"
+        },
+        {
+          "url": "https://x.com/paradex/status/2135718313133064684",
+          "publishedAt": "2026-12-23T21:45:00.235000+09:00",
+          "dateBasis": "X snowflake timestamp, Asia/Seoul; author and text verified via official X public embed",
+          "kind": "Official project post"
+        },
+        {
+          "url": "https://x.com/paradex/status/2136069696856428752",
+          "publishedAt": "2026-12-24T21:01:16.643000+09:00",
+          "dateBasis": "X snowflake timestamp, Asia/Seoul; author and text verified via official X public embed",
+          "kind": "Official project post"
+        },
+        {
+          "url": "https://x.com/paradex/status/2135820259760410992",
+          "publishedAt": "2026-12-24T04:30:06.205000+09:00",
+          "dateBasis": "X snowflake timestamp, Asia/Seoul; author and text verified via official X public embed",
+          "kind": "Official project post"
+        }
+      ],
+      "previousNote": "Listed Anthropic (ANT) options with up to $300K instant liquidity. Launched Onboarding V2 with passkey sign-in.",
+      "note": "Added GOOGL, MRVL, CRWD and COIN options. Reported $374M options OI on Dec 24.",
+      "changed": true,
+      "status": "Verified in-window official update",
+      "coverageGaps": []
+    },
+    {
+      "name": "Thetanuts",
+      "sourcesChecked": [
+        {
+          "url": "https://thetanuts.finance",
+          "resolved": "https://app.thetanuts.finance/",
+          "status": 200
+        },
+        {
+          "url": "https://x.com/ThetanutsFi",
+          "resolved": "https://x.com/ThetanutsFi",
+          "status": 200
+        },
+        {
+          "url": "https://nitter.cf/ThetanutsFi",
+          "status": 200,
+          "kind": "Public X timeline discovery"
+        }
+      ],
+      "datedSources": [],
+      "previousNote": "",
+      "note": "",
+      "changed": false,
+      "status": "No qualifying update verified",
+      "coverageGaps": []
+    },
+    {
+      "name": "Aevo",
+      "sourcesChecked": [
+        {
+          "url": "https://www.aevo.xyz",
+          "resolved": "https://www.aevo.xyz/",
+          "status": 200
+        },
+        {
+          "url": "https://x.com/aevoxyz",
+          "resolved": "https://x.com/aevoxyz",
+          "status": 200
+        },
+        {
+          "url": "https://nitter.cf/aevoxyz",
+          "status": 200,
+          "kind": "Public X timeline discovery"
+        }
+      ],
+      "datedSources": [
+        {
+          "url": "https://x.com/aevoxyz/status/2135386009789452464",
+          "publishedAt": "2026-12-22T23:44:32.944000+09:00",
+          "dateBasis": "X snowflake timestamp, Asia/Seoul; author and text verified via official X public embed",
+          "kind": "Official project post"
+        }
+      ],
+      "previousNote": "Opened a market-making program for BTC and ETH perps and options, with 250,000 AEVO reserved each week.",
+      "note": "Year-end 808,800 USDC reward campaign closes Dec 28 at 08:00 UTC.",
+      "changed": true,
+      "status": "Verified in-window official update",
+      "coverageGaps": []
+    },
+    {
+      "name": "Hypercall",
+      "sourcesChecked": [
+        {
+          "url": "https://hypercall.xyz",
+          "resolved": "https://hypercall.xyz/",
+          "status": 200
+        }
+      ],
+      "datedSources": [],
+      "previousNote": "",
+      "note": "",
+      "changed": false,
+      "status": "No qualifying update verified",
+      "coverageGaps": [
+        "No official X handle recorded; public site checked."
+      ]
+    },
+    {
+      "name": "GammaSwap",
+      "sourcesChecked": [
+        {
+          "url": "https://gammaswap.com",
+          "resolved": "https://gammaswap.com/",
+          "status": 200
+        },
+        {
+          "url": "https://x.com/GammaSwapLabs",
+          "resolved": "https://x.com/GammaSwapLabs",
+          "status": 200
+        },
+        {
+          "url": "https://nitter.cf/GammaSwapLabs",
+          "status": 200,
+          "kind": "Public X timeline discovery"
+        }
+      ],
+      "datedSources": [],
+      "previousNote": "Finished V2 matching-engine and contract changes from its testnet competition and open-sourced its market-making bot.",
+      "note": "",
+      "changed": true,
+      "status": "No qualifying update verified",
+      "coverageGaps": []
+    },
+    {
+      "name": "Dream",
+      "sourcesChecked": [
+        {
+          "url": "https://dreamos.app",
+          "resolved": "https://dream.trade/",
+          "status": 200
+        },
+        {
+          "url": "https://x.com/dreaming",
+          "resolved": "https://x.com/dreaming",
+          "status": 200
+        },
+        {
+          "url": "https://nitter.cf/dreaming",
+          "status": 200,
+          "kind": "Public X timeline discovery"
+        }
+      ],
+      "datedSources": [],
+      "previousNote": "Passed $200M in notional volume. Launched Dream Analytics with live trade data and shareable trade links.",
+      "note": "",
+      "changed": true,
+      "status": "No qualifying update verified",
+      "coverageGaps": []
+    },
+    {
+      "name": "CallPut",
+      "sourcesChecked": [
+        {
+          "url": "https://callput.app",
+          "resolved": "https://callput.app/",
+          "status": 200
+        },
+        {
+          "url": "https://x.com/CallPutApp",
+          "resolved": "https://x.com/CallPutApp",
+          "status": 200
+        },
+        {
+          "url": "https://nitter.cf/CallPutApp",
+          "status": 200,
+          "kind": "Public X timeline discovery"
+        }
+      ],
+      "datedSources": [
+        {
+          "url": "https://x.com/CallPutApp/status/2137122150700253410",
+          "publishedAt": "2026-12-27T18:43:21.193000+09:00",
+          "dateBasis": "X snowflake timestamp, Asia/Seoul; author and text verified via official X public embed",
+          "kind": "Official project post"
+        }
+      ],
+      "previousNote": "Received a Base Builder Grant and reported $500M+ in notional volume. Launched Optionz Korea with Block Scholes.",
+      "note": "Reported over $590M traded and 30 eligible wallets for its S1 airdrop.",
+      "changed": true,
+      "status": "Verified in-window official update",
+      "coverageGaps": []
+    },
+    {
+      "name": "Joyride",
+      "sourcesChecked": [
+        {
+          "url": "https://joyride.exchange",
+          "resolved": "https://joyride.exchange/",
+          "status": 200
+        },
+        {
+          "url": "https://x.com/JoyrideExchange",
+          "resolved": "https://x.com/JoyrideExchange",
+          "status": 200
+        },
+        {
+          "url": "https://nitter.cf/JoyrideExchange",
+          "status": 200,
+          "kind": "Public X timeline discovery"
+        }
+      ],
+      "datedSources": [
+        {
+          "url": "https://x.com/JoyrideExchange/status/2136459235160621097",
+          "publishedAt": "2026-12-25T22:49:09.812000+09:00",
+          "dateBasis": "X snowflake timestamp, Asia/Seoul; author and text verified via official X public embed",
+          "kind": "Official project post"
+        }
+      ],
+      "previousNote": "",
+      "note": "Shared closed alpha invitation access.",
+      "changed": true,
+      "status": "Verified in-window official update",
+      "coverageGaps": []
+    },
+    {
+      "name": "Olive",
+      "sourcesChecked": [
+        {
+          "url": "https://olive.exchange",
+          "resolved": "https://olive.exchange/",
+          "status": 200
+        },
+        {
+          "url": "https://x.com/Olive_Exchange",
+          "resolved": "https://x.com/Olive_Exchange",
+          "status": 200
+        },
+        {
+          "url": "https://nitter.cf/Olive_Exchange",
+          "status": 200,
+          "kind": "Public X timeline discovery"
+        }
+      ],
+      "datedSources": [],
+      "previousNote": "",
+      "note": "",
+      "changed": false,
+      "status": "No qualifying update verified",
+      "coverageGaps": []
+    },
+    {
+      "name": "3Jane",
+      "sourcesChecked": [
+        {
+          "url": "https://www.3jane.xyz",
+          "resolved": "https://www.3jane.xyz/",
+          "status": 200
+        },
+        {
+          "url": "https://x.com/3janexyz",
+          "resolved": "https://x.com/3janexyz",
+          "status": 200
+        },
+        {
+          "url": "https://nitter.cf/3janexyz",
+          "status": 200,
+          "kind": "Public X timeline discovery"
+        }
+      ],
+      "datedSources": [
+        {
+          "url": "https://x.com/3janexyz/status/2135753057321533946",
+          "publishedAt": "2026-12-24T00:03:03.895000+09:00",
+          "dateBasis": "X snowflake timestamp, Asia/Seoul; author and text verified via official X public embed",
+          "kind": "Official project post"
+        }
+      ],
+      "previousNote": "Signed a $5M senior warehouse facility with GigFi and added DefiLlama proof of reserves for USD3.",
+      "note": "Expanded to Base via Chainlink CCIP. Reports $100M+ deployed across six fintech lenders.",
+      "changed": true,
+      "status": "Verified in-window official update",
+      "coverageGaps": []
+    },
+    {
+      "name": "Volmex",
+      "sourcesChecked": [
+        {
+          "url": "https://volmex.finance",
+          "resolved": "https://volmex.finance/",
+          "status": 200
+        },
+        {
+          "url": "https://x.com/volmexfinance",
+          "resolved": "https://x.com/volmexfinance",
+          "status": 200
+        },
+        {
+          "url": "https://nitter.cf/volmexfinance",
+          "status": 200,
+          "kind": "Public X timeline discovery"
+        }
+      ],
+      "datedSources": [],
+      "previousNote": "",
+      "note": "",
+      "changed": false,
+      "status": "No qualifying update verified",
+      "coverageGaps": []
+    },
+    {
+      "name": "Hunch",
+      "sourcesChecked": [
+        {
+          "url": "https://www.hunch.cool",
+          "resolved": "https://www.hunch.cool/",
+          "status": 200
+        }
+      ],
+      "datedSources": [],
+      "previousNote": "",
+      "note": "",
+      "changed": false,
+      "status": "No qualifying update verified",
+      "coverageGaps": [
+        "No official X handle recorded; public site checked."
+      ]
+    },
+    {
+      "name": "Rysk",
+      "sourcesChecked": [
+        {
+          "url": "https://app.rysk.finance",
+          "resolved": "https://app.rysk.finance/",
+          "status": 200
+        },
+        {
+          "url": "https://x.com/ryskfinance",
+          "resolved": "https://x.com/ryskfinance",
+          "status": 200
+        },
+        {
+          "url": "https://nitter.cf/ryskfinance",
+          "status": 200,
+          "kind": "Public X timeline discovery"
+        }
+      ],
+      "datedSources": [
+        {
+          "url": "https://x.com/ryskfinance/status/2135427886085468224",
+          "publishedAt": "2026-12-23T02:30:57.031000+09:00",
+          "dateBasis": "X snowflake timestamp, Asia/Seoul; author and text verified via official X public embed",
+          "kind": "Official project post"
+        }
+      ],
+      "previousNote": "",
+      "note": "Introduced Explore Strategies for finding and executing strategies.",
+      "changed": true,
+      "status": "Verified in-window official update",
+      "coverageGaps": []
+    },
+    {
+      "name": "Panoptic",
+      "sourcesChecked": [
+        {
+          "url": "https://panoptic.xyz",
+          "resolved": "https://panoptic.xyz/",
+          "status": 200
+        },
+        {
+          "url": "https://x.com/Panoptic_xyz",
+          "resolved": "https://x.com/Panoptic_xyz",
+          "status": 200
+        },
+        {
+          "url": "https://nitter.cf/Panoptic_xyz",
+          "status": 200,
+          "kind": "Public X timeline discovery"
+        }
+      ],
+      "datedSources": [
+        {
+          "url": "https://x.com/Panoptic_xyz/status/2135913228320354577",
+          "publishedAt": "2026-12-24T10:39:31.637000+09:00",
+          "dateBasis": "X snowflake timestamp, Asia/Seoul; author and text verified via official X public embed",
+          "kind": "Official project post"
+        }
+      ],
+      "previousNote": "Launched Perpetual Covered Calls (PCCs), streaming options premium on held tokens and tokenized equities.",
+      "note": "Finished unwinding affected pools; withdrawals reopened in the UI.",
+      "changed": true,
+      "status": "Verified in-window official update",
+      "coverageGaps": []
+    },
+    {
+      "name": "Hegic",
+      "sourcesChecked": [
+        {
+          "url": "https://www.hegic.co",
+          "resolved": "https://www.hegic.co/",
+          "status": 200
+        },
+        {
+          "url": "https://x.com/HegicOptions",
+          "resolved": "https://x.com/HegicOptions",
+          "status": 200
+        },
+        {
+          "url": "https://nitter.cf/HegicOptions",
+          "status": 200,
+          "kind": "Public X timeline discovery"
+        }
+      ],
+      "datedSources": [],
+      "previousNote": "Halted options trading after an exploit of off-chain oracle prices; said affected users will be fully compensated.",
+      "note": "",
+      "changed": true,
+      "status": "No qualifying update verified",
+      "coverageGaps": []
+    },
+    {
+      "name": "Deri",
+      "sourcesChecked": [
+        {
+          "url": "https://deri.io",
+          "resolved": "https://deri.io/",
+          "status": 200
+        },
+        {
+          "url": "https://x.com/DeriProtocol",
+          "resolved": "https://x.com/DeriProtocol",
+          "status": 200
+        },
+        {
+          "url": "https://nitter.cf/DeriProtocol",
+          "status": 200,
+          "kind": "Public X timeline discovery"
+        }
+      ],
+      "datedSources": [],
+      "previousNote": "",
+      "note": "",
+      "changed": false,
+      "status": "No qualifying update verified",
+      "coverageGaps": []
+    },
+    {
+      "name": "Odette",
+      "sourcesChecked": [
+        {
+          "url": "https://odette.fi",
+          "resolved": "https://odette.fi/",
+          "status": 200
+        },
+        {
+          "url": "https://x.com/odetteonchain",
+          "resolved": "https://x.com/odetteonchain",
+          "status": 200
+        },
+        {
+          "url": "https://nitter.cf/odetteonchain",
+          "status": 200,
+          "kind": "Public X timeline discovery"
+        }
+      ],
+      "datedSources": [],
+      "previousNote": "",
+      "note": "",
+      "changed": false,
+      "status": "No qualifying update verified",
+      "coverageGaps": []
+    },
+    {
+      "name": "SOFA.org",
+      "sourcesChecked": [
+        {
+          "url": "https://www.sofa.org",
+          "resolved": "https://www.sofa.org/",
+          "status": 403
+        },
+        {
+          "url": "https://x.com/SOFAorgDAO",
+          "resolved": "https://x.com/SOFAorgDAO",
+          "status": 200
+        },
+        {
+          "url": "https://nitter.cf/SOFAorgDAO",
+          "status": 200,
+          "kind": "Public X timeline discovery"
+        }
+      ],
+      "datedSources": [
+        {
+          "url": "https://x.com/SOFAorgDAO/status/2134886473426219376",
+          "publishedAt": "2026-12-21T14:39:34.194000+09:00",
+          "dateBasis": "X snowflake timestamp, Asia/Seoul; author and text verified via official X public embed",
+          "kind": "Official project post"
+        }
+      ],
+      "previousNote": "Paused new orders on some products after a market-maker quoting interruption; said quoting resumes next week.",
+      "note": "Reported burning 3,898 RCH from fees and the automator airdrop share.",
+      "changed": true,
+      "status": "Verified in-window official update",
+      "coverageGaps": [
+        "One or more public pages were unavailable."
+      ]
+    },
+    {
+      "name": "Toros",
+      "sourcesChecked": [
+        {
+          "url": "https://chamberfi.com",
+          "resolved": "https://chamberfi.com/",
+          "status": 200
+        },
+        {
+          "url": "https://x.com/torosfinance",
+          "resolved": "https://x.com/torosfinance",
+          "status": 200
+        },
+        {
+          "url": "https://nitter.cf/torosfinance",
+          "status": 200,
+          "kind": "Public X timeline discovery"
+        }
+      ],
+      "datedSources": [],
+      "previousNote": "Added a Derive trader badge on Base that pays 5% USDC cashback on option buys made through Toros.",
+      "note": "",
+      "changed": true,
+      "status": "No qualifying update verified",
+      "coverageGaps": []
+    },
+    {
+      "name": "Stryke",
+      "sourcesChecked": [
+        {
+          "url": "https://www.stryke.xyz",
+          "resolved": "https://stryke.xyz/",
+          "status": 200
+        },
+        {
+          "url": "https://x.com/stryke_xyz",
+          "resolved": "https://x.com/stryke_xyz",
+          "status": 200
+        },
+        {
+          "url": "https://nitter.cf/stryke_xyz",
+          "status": 200,
+          "kind": "Public X timeline discovery"
+        }
+      ],
+      "datedSources": [
+        {
+          "url": "https://x.com/stryke_xyz/status/2135082656853361000",
+          "publishedAt": "2026-12-22T03:39:07.968000+09:00",
+          "dateBasis": "X snowflake timestamp, Asia/Seoul; author and text verified via official X public embed",
+          "kind": "Official project post"
+        }
+      ],
+      "previousNote": "",
+      "note": "Added options on ANT, TSLA and three other tech stocks.",
+      "changed": true,
+      "status": "Verified in-window official update",
+      "coverageGaps": []
+    },
+    {
+      "name": "Carmine",
+      "sourcesChecked": [
+        {
+          "url": "https://carmine.finance",
+          "resolved": "https://carmine.finance/",
+          "status": 200
+        },
+        {
+          "url": "https://x.com/CarmineOptions",
+          "resolved": "https://x.com/CarmineOptions",
+          "status": 200
+        },
+        {
+          "url": "https://nitter.cf/CarmineOptions",
+          "status": 200,
+          "kind": "Public X timeline discovery"
+        }
+      ],
+      "datedSources": [],
+      "previousNote": "",
+      "note": "",
+      "changed": false,
+      "status": "No qualifying update verified",
+      "coverageGaps": []
+    },
+    {
+      "name": "Prodigy.Fi",
+      "sourcesChecked": [
+        {
+          "url": "https://prodigy.fi",
+          "resolved": "https://app.prodigy.fi/",
+          "status": 200
+        },
+        {
+          "url": "https://x.com/ProdigyFi",
+          "resolved": "https://x.com/ProdigyFi",
+          "status": 200
+        },
+        {
+          "url": "https://nitter.cf/ProdigyFi",
+          "status": 200,
+          "kind": "Public X timeline discovery"
+        }
+      ],
+      "datedSources": [
+        {
+          "url": "https://x.com/ProdigyFi/status/2136122606122312059",
+          "publishedAt": "2026-12-25T00:31:31.195000+09:00",
+          "dateBasis": "X snowflake timestamp, Asia/Seoul; author and text verified via official X public embed",
+          "kind": "Official project post"
+        }
+      ],
+      "previousNote": "Listed SPCXx (tokenized SpaceX) buy and sell vaults expiring Dec 2.",
+      "note": "Bitcoin vaults went live on Base, Ethereum and Hyperliquid.",
+      "changed": true,
+      "status": "Verified in-window official update",
+      "coverageGaps": []
+    },
+    {
+      "name": "Hypersurface",
+      "sourcesChecked": [
+        {
+          "url": "https://app.hypersurface.io",
+          "resolved": "https://app.hypersurface.io/",
+          "status": 200
+        },
+        {
+          "url": "https://x.com/hypersurfaceX",
+          "resolved": "https://x.com/hypersurfaceX",
+          "status": 200
+        },
+        {
+          "url": "https://nitter.cf/hypersurfaceX",
+          "status": 200,
+          "kind": "Public X timeline discovery"
+        }
+      ],
+      "datedSources": [],
+      "previousNote": "",
+      "note": "",
+      "changed": false,
+      "status": "No qualifying update verified",
+      "coverageGaps": []
+    },
+    {
+      "name": "Stochastic",
+      "sourcesChecked": [
+        {
+          "url": "https://stochastic.finance",
+          "resolved": "https://stochastic.finance/",
+          "status": 200
+        },
+        {
+          "url": "https://x.com/stochastic_fin",
+          "resolved": "https://x.com/stochastic_fin",
+          "status": 200
+        },
+        {
+          "url": "https://nitter.cf/stochastic_fin",
+          "status": 200,
+          "kind": "Public X timeline discovery"
+        }
+      ],
+      "datedSources": [],
+      "previousNote": "",
+      "note": "",
+      "changed": false,
+      "status": "No qualifying update verified",
+      "coverageGaps": []
+    },
+    {
+      "name": "Omen",
+      "sourcesChecked": [
+        {
+          "url": "https://omen.trade",
+          "resolved": "https://omen.trade/",
+          "status": 200
+        },
+        {
+          "url": "https://x.com/omenapp",
+          "resolved": "https://x.com/omenapp",
+          "status": 200
+        },
+        {
+          "url": "https://nitter.cf/omenapp",
+          "status": 200,
+          "kind": "Public X timeline discovery"
+        }
+      ],
+      "datedSources": [],
+      "previousNote": "",
+      "note": "",
+      "changed": false,
+      "status": "No qualifying update verified",
+      "coverageGaps": []
+    },
+    {
+      "name": "Gage",
+      "sourcesChecked": [
+        {
+          "url": "https://gage.cash",
+          "resolved": "https://gage.cash/",
+          "status": 200
+        },
+        {
+          "url": "https://x.com/gagedotcash",
+          "resolved": "https://x.com/gagedotcash",
+          "status": 200
+        },
+        {
+          "url": "https://nitter.cf/gagedotcash",
+          "status": 200,
+          "kind": "Public X timeline discovery"
+        }
+      ],
+      "datedSources": [],
+      "previousNote": "",
+      "note": "",
+      "changed": false,
+      "status": "No qualifying update verified",
+      "coverageGaps": []
+    },
+    {
+      "name": "SuperVega",
+      "sourcesChecked": [
+        {
+          "url": "https://supervega.app",
+          "resolved": "https://supervega.app/",
+          "status": 200
+        },
+        {
+          "url": "https://x.com/SuperVegaXYZ",
+          "resolved": "https://x.com/SuperVegaXYZ",
+          "status": 200
+        },
+        {
+          "url": "https://nitter.cf/SuperVegaXYZ",
+          "status": 200,
+          "kind": "Public X timeline discovery"
+        }
+      ],
+      "datedSources": [],
+      "previousNote": "Listed HYPE options with daily, monthly and quarterly expiries.",
+      "note": "",
+      "changed": true,
+      "status": "No qualifying update verified",
+      "coverageGaps": []
+    },
+    {
+      "name": "Saffron",
+      "sourcesChecked": [
+        {
+          "url": "https://saffron.finance",
+          "resolved": "https://saffron.finance/",
+          "status": 200
+        },
+        {
+          "url": "https://x.com/Saffron",
+          "resolved": "https://x.com/Saffron",
+          "status": 200
+        },
+        {
+          "url": "https://nitter.cf/Saffron",
+          "status": 200,
+          "kind": "Public X timeline discovery"
+        }
+      ],
+      "datedSources": [],
+      "previousNote": "",
+      "note": "",
+      "changed": false,
+      "status": "No qualifying update verified",
+      "coverageGaps": []
+    },
+    {
+      "name": "HedgeHood",
+      "sourcesChecked": [
+        {
+          "url": "https://hedgehood.app",
+          "resolved": "https://hedgehood.app/",
+          "status": 200
+        },
+        {
+          "url": "https://x.com/0xHedgehood",
+          "resolved": "https://x.com/0xHedgehood",
+          "status": 200
+        },
+        {
+          "url": "https://nitter.cf/0xHedgehood",
+          "status": 200,
+          "kind": "Public X timeline discovery"
+        }
+      ],
+      "datedSources": [
+        {
+          "url": "https://x.com/0xHedgehood/status/2136255819390022008",
+          "publishedAt": "2026-12-25T09:20:51.713000+09:00",
+          "dateBasis": "X snowflake timestamp, Asia/Seoul; author and text verified via official X public embed",
+          "kind": "Official project post"
+        }
+      ],
+      "previousNote": "Launched Earn Upfront in beta for NVDA covered calls and cash-secured puts, now quoting 24/7.",
+      "note": "Announced a 1,000 USDG holiday drop with deposit and holding conditions.",
+      "changed": true,
+      "status": "Verified in-window official update",
+      "coverageGaps": []
+    },
+    {
+      "name": "Tacticalls",
+      "sourcesChecked": [
+        {
+          "url": "https://tacticalls.xyz",
+          "resolved": "https://tacticalls.xyz/",
+          "status": 200
+        },
+        {
+          "url": "https://x.com/tacticallsXYZ",
+          "resolved": "https://x.com/tacticallsXYZ",
+          "status": 200
+        },
+        {
+          "url": "https://nitter.cf/tacticallsXYZ",
+          "status": 200,
+          "kind": "Public X timeline discovery"
+        }
+      ],
+      "datedSources": [],
+      "previousNote": "Added trading of Derive RWA options through Derive's order book and RFQ.",
+      "note": "",
+      "changed": true,
+      "status": "No qualifying update verified",
+      "coverageGaps": []
+    },
+    {
+      "name": "Heat",
+      "sourcesChecked": [
+        {
+          "url": "https://www.useheat.xyz",
+          "resolved": "https://useheat.xyz/",
+          "status": 200
+        },
+        {
+          "url": "https://x.com/heat_fi",
+          "resolved": "https://x.com/heat_fi",
+          "status": 200
+        },
+        {
+          "url": "https://nitter.cf/heat_fi",
+          "status": 200,
+          "kind": "Public X timeline discovery"
+        }
+      ],
+      "datedSources": [],
+      "previousNote": "",
+      "note": "",
+      "changed": false,
+      "status": "No qualifying update verified",
+      "coverageGaps": []
+    },
+    {
+      "name": "HARDCORE",
+      "sourcesChecked": [
+        {
+          "url": "https://hardcore.finance",
+          "resolved": "https://hardcore.finance/",
+          "status": 200
+        },
+        {
+          "url": "https://x.com/JoinHARDCORE",
+          "resolved": "https://x.com/JoinHARDCORE",
+          "status": 200
+        },
+        {
+          "url": "https://nitter.cf/JoinHARDCORE",
+          "status": 200,
+          "kind": "Public X timeline discovery"
+        }
+      ],
+      "datedSources": [],
+      "previousNote": "",
+      "note": "",
+      "changed": false,
+      "status": "No qualifying update verified",
+      "coverageGaps": []
+    },
+    {
+      "name": "Split Markets",
+      "sourcesChecked": [
+        {
+          "url": "https://split.markets",
+          "resolved": "https://split.markets/",
+          "status": 200
+        },
+        {
+          "url": "https://x.com/splitmarkets",
+          "resolved": "https://x.com/splitmarkets",
+          "status": 200
+        },
+        {
+          "url": "https://nitter.cf/splitmarkets",
+          "status": 200,
+          "kind": "Public X timeline discovery"
+        }
+      ],
+      "datedSources": [],
+      "previousNote": "",
+      "note": "",
+      "changed": false,
+      "status": "No qualifying update verified",
+      "coverageGaps": []
+    },
+    {
+      "name": "IVY",
+      "sourcesChecked": [
+        {
+          "url": "https://ivy.market",
+          "resolved": "https://ivy.market/",
+          "status": 200
+        },
+        {
+          "url": "https://x.com/IvyMarkets",
+          "resolved": "https://x.com/IvyMarkets",
+          "status": 200
+        },
+        {
+          "url": "https://nitter.cf/IvyMarkets",
+          "status": 200,
+          "kind": "Public X timeline discovery"
+        }
+      ],
+      "datedSources": [],
+      "previousNote": "",
+      "note": "",
+      "changed": false,
+      "status": "No qualifying update verified",
+      "coverageGaps": []
+    },
+    {
+      "name": "Ace.Pro",
+      "sourcesChecked": [
+        {
+          "url": "https://ace.pro",
+          "resolved": "https://ace.pro/",
+          "status": 200
+        },
+        {
+          "url": "https://x.com/acedotpro",
+          "resolved": "https://x.com/acedotpro",
+          "status": 200
+        },
+        {
+          "url": "https://nitter.cf/acedotpro",
+          "status": 200,
+          "kind": "Public X timeline discovery"
+        }
+      ],
+      "datedSources": [
+        {
+          "url": "https://x.com/acedotpro/status/2136455146968379548",
+          "publishedAt": "2026-12-25T22:32:55.111000+09:00",
+          "dateBasis": "X snowflake timestamp, Asia/Seoul; author and text verified via official X public embed",
+          "kind": "Official project post"
+        }
+      ],
+      "previousNote": "",
+      "note": "Announced BTC/USD tie updates, Dice Bonus and BNB Chain support. New rounds paused during the upgrade.",
+      "changed": true,
+      "status": "Verified in-window official update",
+      "coverageGaps": []
+    },
+    {
+      "name": "Olive Exchange",
+      "sourcesChecked": [
+        {
+          "url": "https://x.com/Olive_Exchange",
+          "resolved": "https://x.com/Olive_Exchange",
+          "status": 200
+        },
+        {
+          "url": "https://nitter.cf/Olive_Exchange",
+          "status": 200,
+          "kind": "Public X timeline discovery"
+        }
+      ],
+      "datedSources": [],
+      "previousNote": "",
+      "note": "",
+      "changed": false,
+      "status": "No qualifying update verified",
+      "coverageGaps": []
+    },
+    {
+      "name": "Cardinal",
+      "sourcesChecked": [
+        {
+          "url": "https://cardinal.trading/",
+          "resolved": "https://cardinal.trading/",
+          "status": 200
+        },
+        {
+          "url": "https://x.com/cardinal_labs",
+          "resolved": "https://x.com/cardinal_labs",
+          "status": 200
+        },
+        {
+          "url": "https://nitter.cf/cardinal_labs",
+          "status": 200,
+          "kind": "Public X timeline discovery"
+        }
+      ],
+      "datedSources": [],
+      "previousNote": "Announced testnet competition Season 2 from Nov 30, with RWA markets via Derive and 30,000 DRV in prizes.",
+      "note": "",
+      "changed": true,
+      "status": "No qualifying update verified",
+      "coverageGaps": []
+    },
+    {
+      "name": "Bebop",
+      "sourcesChecked": [
+        {
+          "url": "https://bebop.xyz/",
+          "resolved": "https://bebop.xyz/",
+          "status": 200
+        },
+        {
+          "url": "https://x.com/bebop_dex",
+          "resolved": "https://x.com/bebop_dex",
+          "status": 200
+        },
+        {
+          "url": "https://nitter.cf/bebop_dex",
+          "status": 200,
+          "kind": "Public X timeline discovery"
+        }
+      ],
+      "datedSources": [
+        {
+          "url": "https://x.com/bebop_dex/status/2135378546579407080",
+          "publishedAt": "2026-12-22T23:14:53.576000+09:00",
+          "dateBasis": "X snowflake timestamp, Asia/Seoul; author and text verified via official X public embed",
+          "kind": "Official project post"
+        }
+      ],
+      "previousNote": "Opened early access to Bebop Options for Ambire and Zerion wallet users.",
+      "note": "Launched Bebop Options on Base with upfront premiums on WETH and cbBTC.",
+      "changed": true,
+      "status": "Verified in-window official update",
+      "coverageGaps": []
+    },
+    {
+      "name": "Optivi",
+      "sourcesChecked": [
+        {
+          "url": "https://optivi.xyz/",
+          "resolved": "https://optivi.xyz/",
+          "status": 200
+        },
+        {
+          "url": "https://x.com/optivixyz",
+          "resolved": "https://x.com/optivixyz",
+          "status": 200
+        },
+        {
+          "url": "https://nitter.cf/optivixyz",
+          "status": 200,
+          "kind": "Public X timeline discovery"
+        }
+      ],
+      "datedSources": [],
+      "previousNote": "",
+      "note": "",
+      "changed": false,
+      "status": "No qualifying update verified",
+      "coverageGaps": []
+    },
+    {
+      "name": "Acta",
+      "sourcesChecked": [
+        {
+          "url": "https://acta.markets/",
+          "resolved": "https://devnet.acta.markets/earn",
+          "status": 200
+        },
+        {
+          "url": "https://x.com/acta_markets",
+          "resolved": "https://x.com/acta_markets",
+          "status": 200
+        },
+        {
+          "url": "https://nitter.cf/acta_markets",
+          "status": 200,
+          "kind": "Public X timeline discovery"
+        }
+      ],
+      "datedSources": [],
+      "previousNote": "",
+      "note": "",
+      "changed": false,
+      "status": "No qualifying update verified",
+      "coverageGaps": []
+    },
+    {
+      "name": "Pacifica",
+      "sourcesChecked": [
+        {
+          "url": "https://app.pacifica.fi",
+          "resolved": "https://app.pacifica.fi/",
+          "status": 200
+        },
+        {
+          "url": "https://x.com/pacifica_fi",
+          "resolved": "https://x.com/pacifica_fi",
+          "status": 200
+        },
+        {
+          "url": "https://nitter.cf/pacifica_fi",
+          "status": 200,
+          "kind": "Public X timeline discovery"
+        }
+      ],
+      "datedSources": [
+        {
+          "url": "https://x.com/pacifica_fi/status/2136460273586503758",
+          "publishedAt": "2026-12-25T22:53:17.392000+09:00",
+          "dateBasis": "X snowflake timestamp, Asia/Seoul; author and text verified via official X public embed",
+          "kind": "Official project post"
+        },
+        {
+          "url": "https://x.com/pacifica_fi/status/2135772518749528283",
+          "publishedAt": "2026-12-24T01:20:23.861000+09:00",
+          "dateBasis": "X snowflake timestamp, Asia/Seoul; author and text verified via official X public embed",
+          "kind": "Official project post"
+        },
+        {
+          "url": "https://x.com/pacifica_fi/status/2134987006627471447",
+          "publishedAt": "2026-12-21T21:19:03.177000+09:00",
+          "dateBasis": "X snowflake timestamp, Asia/Seoul; author and text verified via official X public embed",
+          "kind": "Official project post"
+        }
+      ],
+      "previousNote": "Launched Print Strangle orders and listed QQQ with up to 20x leverage.",
+      "note": "Launched native Arbitrum access, Print Scale Orders and Neptune Dashboards.",
+      "changed": true,
+      "status": "Verified in-window official update",
+      "coverageGaps": []
+    },
+    {
+      "name": "yutori",
+      "sourcesChecked": [
+        {
+          "url": "https://x.com/yutori_trade",
+          "resolved": "https://x.com/yutori_trade",
+          "status": 200
+        },
+        {
+          "url": "https://nitter.cf/yutori_trade",
+          "status": 200,
+          "kind": "Public X timeline discovery"
+        }
+      ],
+      "datedSources": [
+        {
+          "url": "https://x.com/yutori_trade/status/2135445944254795976",
+          "publishedAt": "2026-12-23T03:42:42.434000+09:00",
+          "dateBasis": "X snowflake timestamp, Asia/Seoul; author and text verified via official X public embed",
+          "kind": "Official project post"
+        },
+        {
+          "url": "https://x.com/yutori_trade/status/2136158789724508475",
+          "publishedAt": "2026-12-25T02:55:18.038000+09:00",
+          "dateBasis": "X snowflake timestamp, Asia/Seoul; author and text verified via official X public embed",
+          "kind": "Official project post"
+        }
+      ],
+      "previousNote": "",
+      "note": "Added a portfolio P&L chart and deposit shortcut. Listed on DefiLlama.",
+      "changed": true,
+      "status": "Verified in-window official update",
+      "coverageGaps": []
+    }
+  ],
+  "headline": "This week · Dec 21–27: Derive and Paradex add equity options, Bebop launches on Base, Pacifica expands to Arbitrum.",
+  "traderViews": {
+    "sources": [
+      {
+        "name": "QCP Capital",
+        "url": "https://www.qcpgroup.com/topic/market-updates/",
+        "status": "Dec 21 Market Colour verified through official X embeds; elevated IV and thin holiday liquidity."
+      },
+      {
+        "name": "Greeks.live",
+        "url": "https://www.greeks.live/",
+        "status": "No in-window desk view verified. Latest relevant public X posts predate the window."
+      },
+      {
+        "name": "Deribit Insights",
+        "url": "https://insights.deribit.com/industry/",
+        "status": "Dec 25 expiry data and Dec 21 calendar verified on official Deribit X; expiry data included."
+      },
+      {
+        "name": "Block Scholes",
+        "url": "https://www.blockscholes.com/research",
+        "status": "Dec 23 BSIV and SUI historical volatility comparison verified on official X."
+      },
+      {
+        "name": "Glassnode",
+        "url": "https://research.glassnode.com/the-week-onchain-week-51-2026/",
+        "status": "Dec 22 Holiday Range research verified, including its options section."
+      },
+      {
+        "name": "Amberdata",
+        "url": "https://blog.amberdata.io/tag/featured",
+        "status": "Public X profile unavailable; no dated derivatives view verified."
+      },
+      {
+        "name": "Volmex",
+        "url": "https://blog.volmex.finance/",
+        "status": "Public X showed a video without a substantive textual view; no dated options view verified."
+      }
+    ],
+    "items": [
+      {
+        "id": "qcp-2026-12-21",
+        "publisher": "QCP Capital",
+        "author": "QCP Capital",
+        "date": "2026-12-21",
+        "assets": [
+          "BTC",
+          "Crypto"
+        ],
+        "horizon": "Christmas week",
+        "stance": "Elevated volatility",
+        "title": "Thin holiday liquidity raises gap risk",
+        "view": "QCP described rangebound crypto trading but elevated implied volatility. With holiday liquidity thinning, it warned that modest flows could produce larger moves.",
+        "url": "https://x.com/QCPgroup/status/2134952248648352011",
+        "type": "Desk commentary",
+        "relatedUrls": [
+          "https://x.com/QCPgroup/status/2134952251978551393"
+        ]
+      },
+      {
+        "id": "deribit-2026-12-25",
+        "publisher": "Deribit Insights",
+        "author": "Deribit",
+        "date": "2026-12-25",
+        "assets": [
+          "BTC",
+          "ETH"
+        ],
+        "horizon": "Dec 25 expiry",
+        "stance": "Call-heavy expiry",
+        "title": "Year-end expiry is call-heavy",
+        "view": "Deribit flagged about $10.83B of options due to expire on Dec 25. It reported calls at 63% of expiring notional, with BTC and ETH max pain at $60K and $1.75K.",
+        "url": "https://x.com/DeribitOfficial/status/2136173223578681574",
+        "type": "Expiry data"
+      },
+      {
+        "id": "blockscholes-2026-12-23",
+        "publisher": "Block Scholes",
+        "author": "Block Scholes",
+        "date": "2026-12-23",
+        "assets": [
+          "BTC",
+          "ETH",
+          "SOL"
+        ],
+        "horizon": "30-day implied volatility",
+        "stance": "Mixed volatility",
+        "title": "SOL volatility rises as BTC eases on the week",
+        "view": "Block Scholes put 30-day implied volatility at 77.3% for BTC, 83.5% for ETH and 92.8% for SOL. Over seven days BTC fell 1.9 vol points while SOL rose 6.1.",
+        "url": "https://x.com/BlockScholes/status/2135683833093607426",
+        "type": "Volatility index"
+      },
+      {
+        "id": "blockscholes-sui-2026-12-23",
+        "publisher": "Block Scholes",
+        "author": "Block Scholes",
+        "date": "2026-12-23",
+        "assets": [
+          "SUI",
+          "BTC"
+        ],
+        "horizon": "30-day forward realized volatility",
+        "stance": "Mixed volatility",
+        "title": "SUI implied volatility was an uneven guide",
+        "view": "In its historical comparison, Block Scholes found SUI 30-day implied volatility exceeded subsequent realized volatility on 46.4% of days. Its average errors were larger than BTC’s.",
+        "url": "https://x.com/BlockScholes/status/2135398919534481826",
+        "type": "Research note"
+      },
+      {
+        "id": "glassnode-2026-12-22",
+        "publisher": "Glassnode",
+        "author": "Glassnode",
+        "date": "2026-12-22",
+        "assets": [
+          "BTC"
+        ],
+        "horizon": "Holiday week",
+        "stance": "Rangebound",
+        "title": "Holiday range with calmer options pricing",
+        "view": "Glassnode expected holiday trading to stay mostly within the $41K–$51K range. It reported one-week implied volatility back near 60%, close to recent realized volatility.",
+        "url": "https://research.glassnode.com/the-week-onchain-week-51-2026/",
+        "type": "Research note"
+      }
+    ]
+  },
+  "summary": {
+    "reviewed": 43,
+    "withVerifiedNews": 16,
+    "notesChanged": 23,
+    "notesCleared": 7,
+    "traderViewsAdded": 5
+  },
+  "telegramHighlights": [
+    "Derive·Paradex: 주식 옵션 상장",
+    "Bebop: Base 옵션 출시",
+    "Pacifica: Arbitrum 지원"
+  ]
+}
