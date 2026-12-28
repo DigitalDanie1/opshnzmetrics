@@ -9,8 +9,8 @@
   "Paradex": {
     "file": "shots/paradex.jpg",
     "url": "https://app.paradex.trade/trade/BTC-USD-PERP",
-    "at": "2026-12-21T07:11:32.144Z",
-    "kb": 129,
+    "at": "2026-12-28T08:00:40.693Z",
+    "kb": 124,
     "hid": 0
   },
   "Derive": {
@@ -247,22 +247,22 @@
   "Ace.Pro": {
     "file": "shots/ace-pro.jpg",
     "url": "https://beta.ace.pro/",
-    "at": "2026-12-21T07:11:43.932Z",
-    "kb": 110,
+    "at": "2026-12-28T08:01:01.215Z",
+    "kb": 116,
     "hid": 0
   },
   "Cardinal": {
     "file": "shots/cardinal.jpg",
     "url": "https://cardinal.trading/",
-    "at": "2026-12-21T07:11:31.521Z",
+    "at": "2026-12-28T08:00:39.847Z",
     "kb": 52,
     "hid": 0
   },
   "Acta": {
     "file": "shots/acta.jpg",
     "url": "https://acta.markets/earn",
-    "at": "2026-12-21T07:11:44.329Z",
-    "kb": 40,
+    "at": "2026-12-28T08:00:52.329Z",
+    "kb": 41,
     "hid": 1
   },
   "Optivi": {
@@ -275,7 +275,7 @@
   "Pacifica": {
     "file": "shots/pacifica.jpg",
     "url": "https://app.pacifica.fi",
-    "at": "2026-12-21T07:11:51.776Z",
+    "at": "2026-12-28T08:01:01.332Z",
     "kb": 133,
     "hid": 3
   }
