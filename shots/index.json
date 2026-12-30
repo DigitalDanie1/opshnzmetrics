@@ -2,8 +2,8 @@
   "Thetanuts": {
     "file": "shots/thetanuts.jpg",
     "url": "https://app.thetanuts.finance",
-    "at": "2026-12-24T07:22:14.096Z",
-    "kb": 41,
+    "at": "2026-12-30T07:52:19.734Z",
+    "kb": 31,
     "hid": 1
   },
   "Paradex": {
@@ -16,148 +16,148 @@
   "Derive": {
     "file": "shots/derive.jpg",
     "url": "https://www.derive.xyz/options/eth",
-    "at": "2026-12-24T07:22:17.634Z",
+    "at": "2026-12-30T07:52:21.503Z",
     "kb": 143,
     "hid": 0
   },
   "Aevo": {
     "file": "shots/aevo.jpg",
     "url": "https://app.aevo.xyz/option/eth",
-    "at": "2026-12-24T07:22:13.803Z",
-    "kb": 54,
+    "at": "2026-12-30T07:52:19.353Z",
+    "kb": 35,
     "hid": 0
   },
   "Hypercall": {
     "file": "shots/hypercall.jpg",
     "url": "https://app.hypercall.xyz",
-    "at": "2026-12-24T07:22:26.771Z",
-    "kb": 106,
+    "at": "2026-12-30T07:52:31.744Z",
+    "kb": 101,
     "hid": 0
   },
   "GammaSwap": {
     "file": "shots/gammaswap.jpg",
     "url": "https://app.gammaswap.com",
-    "at": "2026-12-24T07:22:26.244Z",
-    "kb": 91,
+    "at": "2026-12-30T07:52:31.375Z",
+    "kb": 63,
     "hid": 3
   },
   "Dream": {
     "file": "shots/dream.jpg",
     "url": "https://dreamos.app",
-    "at": "2026-12-24T07:22:28.578Z",
+    "at": "2026-12-30T07:52:32.731Z",
     "kb": 47,
     "hid": 0
   },
   "CallPut": {
     "file": "shots/callput.jpg",
     "url": "https://callput.app",
-    "at": "2026-12-24T07:22:36.765Z",
+    "at": "2026-12-30T07:52:42.836Z",
     "kb": 58,
     "hid": 0
   },
   "Joyride": {
     "file": "shots/joyride.jpg",
     "url": "https://joyride.exchange",
-    "at": "2026-12-24T07:22:37.466Z",
+    "at": "2026-12-30T07:52:42.571Z",
     "kb": 68,
     "hid": 0
   },
   "Olive": {
     "file": "shots/olive.jpg",
     "url": "https://olive.exchange",
-    "at": "2026-12-24T07:22:40.003Z",
+    "at": "2026-12-30T07:52:44.159Z",
     "kb": 101,
     "hid": 0
   },
   "3Jane": {
     "file": "shots/3jane.jpg",
     "url": "https://app.3jane.xyz",
-    "at": "2026-12-24T07:22:47.684Z",
-    "kb": 118,
+    "at": "2026-12-30T07:52:54.174Z",
+    "kb": 113,
     "hid": 0
   },
   "Volmex": {
     "file": "shots/volmex.jpg",
     "url": "https://app.hyperliquid.xyz/trade/mkts:BVIV",
-    "at": "2026-12-24T07:22:48.541Z",
-    "kb": 134,
+    "at": "2026-12-30T07:52:53.475Z",
+    "kb": 86,
     "hid": 1
   },
   "Hunch": {
     "file": "shots/hunch.jpg",
     "url": "https://www.hunch.cool",
-    "at": "2026-12-24T07:22:50.622Z",
+    "at": "2026-12-30T07:52:54.826Z",
     "kb": 59,
     "hid": 0
   },
   "Hegic": {
     "file": "shots/hegic.jpg",
     "url": "https://www.hegic.co",
-    "at": "2026-12-24T07:23:22.148Z",
+    "at": "2026-12-30T07:53:26.816Z",
     "kb": 50,
     "hid": 0
   },
   "Panoptic": {
     "file": "shots/panoptic.jpg",
     "url": "https://panoptic.xyz",
-    "at": "2026-12-24T07:23:21.766Z",
+    "at": "2026-12-30T07:53:26.367Z",
     "kb": 71,
     "hid": 0
   },
   "Rysk": {
     "file": "shots/rysk.jpg",
     "url": "https://app.rysk.finance",
-    "at": "2026-12-24T07:22:59.450Z",
-    "kb": 120,
+    "at": "2026-12-30T07:53:04.790Z",
+    "kb": 123,
     "hid": 0
   },
   "Deri": {
     "file": "shots/deri.jpg",
     "url": "https://deri.io",
-    "at": "2026-12-24T07:23:33.066Z",
+    "at": "2026-12-30T07:53:37.572Z",
     "kb": 52,
     "hid": 1
   },
   "Toros": {
     "file": "shots/toros.jpg",
     "url": "https://chamberfi.com",
-    "at": "2026-12-24T07:23:43.778Z",
-    "kb": 38,
+    "at": "2026-12-30T07:53:48.012Z",
+    "kb": 39,
     "hid": 1
   },
   "Stryke": {
     "file": "shots/stryke.jpg",
     "url": "https://www.stryke.xyz",
-    "at": "2026-12-24T07:23:44.276Z",
+    "at": "2026-12-30T07:53:48.921Z",
     "kb": 86,
     "hid": 0
   },
   "Prodigy.Fi": {
     "file": "shots/prodigy-fi.jpg",
     "url": "https://prodigy.fi",
-    "at": "2026-12-24T07:23:55.712Z",
+    "at": "2026-12-30T07:54:00.139Z",
     "kb": 60,
     "hid": 1
   },
   "Omen": {
     "file": "shots/omen.jpg",
     "url": "https://omen.trade",
-    "at": "2026-12-24T07:24:06.861Z",
+    "at": "2026-12-30T07:54:10.527Z",
     "kb": 62,
     "hid": 0
   },
   "HedgeHood": {
     "file": "shots/hedgehood.jpg",
     "url": "https://hedgehood.app",
-    "at": "2026-12-24T07:24:17.483Z",
+    "at": "2026-12-30T07:54:21.618Z",
     "kb": 53,
     "hid": 0
   },
   "Heat": {
     "file": "shots/heat.jpg",
     "url": "https://www.useheat.xyz",
-    "at": "2026-12-24T07:23:01.112Z",
-    "kb": 107,
+    "at": "2026-12-30T07:53:05.244Z",
+    "kb": 110,
     "hid": 0
   },
   "Tacticalls": {
@@ -170,35 +170,35 @@
   "HARDCORE": {
     "file": "shots/hardcore.jpg",
     "url": "https://hardcore.finance",
-    "at": "2026-12-24T07:23:10.504Z",
+    "at": "2026-12-30T07:53:15.856Z",
     "kb": 126,
     "hid": 0
   },
   "Split Markets": {
     "file": "shots/split-markets.jpg",
     "url": "https://split.markets/updown",
-    "at": "2026-12-24T07:24:17.652Z",
-    "kb": 116,
+    "at": "2026-12-30T07:54:22.388Z",
+    "kb": 121,
     "hid": 0
   },
   "Odette": {
     "file": "shots/odette.jpg",
     "url": "https://odette.fi",
-    "at": "2026-12-24T07:23:32.712Z",
+    "at": "2026-12-30T07:53:37.298Z",
     "kb": 64,
     "hid": 0
   },
   "SOFA.org": {
     "file": "shots/sofa-org.jpg",
     "url": "https://www.sofa.org",
-    "at": "2026-12-24T07:23:32.753Z",
-    "kb": 24,
+    "at": "2026-12-30T07:53:37.997Z",
+    "kb": 34,
     "hid": 0
   },
   "Carmine": {
     "file": "shots/carmine.jpg",
     "url": "https://carmine.finance",
-    "at": "2026-12-24T07:23:43.596Z",
+    "at": "2026-12-30T07:53:48.332Z",
     "kb": 75,
     "hid": 0
   },
@@ -212,36 +212,36 @@
   "Stochastic": {
     "file": "shots/stochastic.jpg",
     "url": "https://stochastic.finance",
-    "at": "2026-12-24T07:23:55.875Z",
-    "kb": 100,
+    "at": "2026-12-30T07:54:01.212Z",
+    "kb": 103,
     "hid": 0
   },
   "Gage": {
     "file": "shots/gage.jpg",
     "url": "https://gage.cash",
-    "at": "2026-12-24T07:24:06.877Z",
-    "kb": 73,
+    "at": "2026-12-30T07:54:11.131Z",
+    "kb": 72,
     "hid": 0
   },
   "Saffron": {
     "file": "shots/saffron.jpg",
     "url": "https://app.saffron.finance",
-    "at": "2026-12-24T07:24:17.875Z",
+    "at": "2026-12-30T07:54:22.188Z",
     "kb": 47,
     "hid": 2
   },
   "SuperVega": {
     "file": "shots/supervega.jpg",
     "url": "https://supervega.app",
-    "at": "2026-12-24T07:24:06.246Z",
-    "kb": 63,
+    "at": "2026-12-30T07:54:11.737Z",
+    "kb": 99,
     "hid": 0
   },
   "IVY": {
     "file": "shots/ivy.jpg",
     "url": "https://ivy.market/early-access",
-    "at": "2026-12-24T07:23:10.584Z",
-    "kb": 89,
+    "at": "2026-12-30T07:53:16.179Z",
+    "kb": 87,
     "hid": 0
   },
   "Ace.Pro": {
