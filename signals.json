@@ -1100,5 +1100,12 @@
   "text": "BVIV 68.1 (−0.4% 24h) — BTC implied vol easing",
   "href": "#/deep/Volmex",
   "key": "BVIV"
+ },
+ {
+  "d": "2027-01-01",
+  "kind": "vol",
+  "text": "BVIV 68.1 (−0.4% 24h) — BTC implied vol easing",
+  "href": "#/deep/Volmex",
+  "key": "BVIV"
  }
 ]
